@@ -496,5 +496,23 @@
       }
     },
     "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/com.burbn.barcelona.png"
+  },
+  "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa": {
+    "bundleIdentifier": "com.xycz.simple-live",
+    "version": "1.13.4",
+    "buildVersion": "11304",
+    "minOSVersion": "13.0",
+    "size": 31996317,
+    "sha256": "3845b1a451e8f240428a58e9766c918c01c25bda5c6ab8a5c15d7451887879b8",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码",
+        "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+        "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+        "NSPhotoLibraryUsageDescription": "保存图片至相册"
+      }
+    },
+    "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/com.xycz.simple-live.png"
   }
 }

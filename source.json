@@ -308,10 +308,28 @@
           "version": "1.9.1",
           "buildVersion": "2026092604",
           "date": "2026-09-26T05:21:55Z",
+          "downloadURL": "https://github.com/StingGrey/eros_fe_boitar/releases/download/v1.9.1-fix-20260926-upscale-ios/Eros-FE_1.9.1-fix_2026092604_unsigned.ipa",
+          "size": 37310253,
+          "minOSVersion": "15.6",
+          "localizedDescription": "修复历史页在重新排序、打开详情和 iPad 分栏尺寸变化后卡片空白的问题，并增加可选择的本地增强算法、真实处理强度和逐页状态说明。\n\n- 新增 waifu2x CUnet 2×、Real-ESRGAN AnimeVideo 2×、MetalFX 空间缩放，保留 Real-CUGAN 2×。模型选择页介绍各自适用场景和局限。\n- 处理强度 0–100%：0% 显示原图；其余将增强结果与 Lanczos 2× 放大混合。降噪独立选择；切换设置会取消旧任务并使用独立缓存。\n- 点击阅读器顶部页码可查看当前页的算法、强度、源图/输出尺寸，以及排队、处理中、已增强或跳过原因。完成处理并解码增强图片后才标记为“超分 2×”。\n- 历史瀑布流按画廊 ID 保持卡片身份，移除不稳定的延迟占位和尺寸缓存，修正缺失封面尺寸导致的无效布局。\n\n使用入口：设置 → 阅读 → 本地超分辨率。\n\n版本：1.9.1 (2026092604)\nBundle Identifier：`cn.honjow.fehv`\nIPA 为未签名的 arm64 真机 Release 包，需要自签后安装。全部模型已内置，无需额外下载。\n\nMetalFX 使用 Apple 原生 GPU 接口，真机会检测支持情况。iOS 模拟器 SDK 不提供 MetalFX，模拟器中会显示不支持；不会静默换用其他算法。神经网络模型和 MetalFX 的清晰度、耗时因图片及设备而异。\n\n验证：16 项 Flutter 测试通过；四种算法在 Mac 原生引擎中验证 2× 尺寸、25%/100% 强度差异和取消；新增 Core ML 模型与 PyTorch 输出做数值对照；iPadOS 27 模拟器安装和启动通过；真机 Release 编译及 IPA 完整性、平台、模型、Bundle ID 校验通过。尚未在用户 iPad 上验证本版本的整段阅读与性能。"
+        },
+        {
+          "version": "1.9.1",
+          "buildVersion": "2026092604",
+          "date": "2026-09-26T05:21:55Z",
           "downloadURL": "https://github.com/StingGrey/eros_fe_ios/releases/download/v1.9.1-fix-20260926-upscale-ios/Eros-FE_1.9.1-fix_2026092604_unsigned.ipa",
           "size": 37310253,
           "minOSVersion": "15.6",
           "localizedDescription": "修复历史页在重新排序、打开详情和 iPad 分栏尺寸变化后卡片空白的问题，并增加可选择的本地增强算法、真实处理强度和逐页状态说明。\n\n- 新增 waifu2x CUnet 2×、Real-ESRGAN AnimeVideo 2×、MetalFX 空间缩放，保留 Real-CUGAN 2×。模型选择页介绍各自适用场景和局限。\n- 处理强度 0–100%：0% 显示原图；其余将增强结果与 Lanczos 2× 放大混合。降噪独立选择；切换设置会取消旧任务并使用独立缓存。\n- 点击阅读器顶部页码可查看当前页的算法、强度、源图/输出尺寸，以及排队、处理中、已增强或跳过原因。完成处理并解码增强图片后才标记为“超分 2×”。\n- 历史瀑布流按画廊 ID 保持卡片身份，移除不稳定的延迟占位和尺寸缓存，修正缺失封面尺寸导致的无效布局。\n\n使用入口：设置 → 阅读 → 本地超分辨率。\n\n版本：1.9.1 (2026092604)\nBundle Identifier：`cn.honjow.fehv`\nIPA 为未签名的 arm64 真机 Release 包，需要自签后安装。全部模型已内置，无需额外下载。\n\nMetalFX 使用 Apple 原生 GPU 接口，真机会检测支持情况。iOS 模拟器 SDK 不提供 MetalFX，模拟器中会显示不支持；不会静默换用其他算法。神经网络模型和 MetalFX 的清晰度、耗时因图片及设备而异。\n\n验证：16 项 Flutter 测试通过；四种算法在 Mac 原生引擎中验证 2× 尺寸、25%/100% 强度差异和取消；新增 Core ML 模型与 PyTorch 输出做数值对照；iPadOS 27 模拟器安装和启动通过；真机 Release 编译及 IPA 完整性、平台、模型、Bundle ID 校验通过。尚未在用户 iPad 上验证本版本的整段阅读与性能。"
+        },
+        {
+          "version": "1.9.1",
+          "buildVersion": "2026092603",
+          "date": "2026-09-26T04:15:06Z",
+          "downloadURL": "https://github.com/StingGrey/eros_fe_boitar/releases/download/v1.9.1-fix-20260926-ios/Eros-FE_1.9.1-fix_2026092603_unsigned.ipa",
+          "size": 31198443,
+          "minOSVersion": "15.6",
+          "localizedDescription": "本次版本修复 iPadOS 27 启动后立即退出的问题，并更新 iPad 界面和本地阅读超分。\n\n- Bundle Identifier 统一为 `cn.honjow.fehv`，Debug、Profile、Release 和本地构建脚本保持一致。\n- 采用 UIScene 生命周期，修复 iPadOS 27 启动崩溃。\n- iPad 底部使用原生 Liquid Glass 导航栏；缩小画廊预览，修正工具栏按钮对齐。\n- 设置保持双栏布局，恢复登录入口和全部八个设置菜单。\n- 新增本地 Real-CUGAN 2× Core ML 超分，包含缓存、取消和质量异常回退。\n- 升级至 Flutter 3.47.5 / Dart 3.13.4。\n\n安装包为 iPhoneOS arm64 Release，版本 `1.9.1`，构建号 `2026092603`，需自行签名后安装。原先使用 `dev2.cn.honjow.fehv` 的安装会被系统视为另一个 App；本包不会自动迁移该安装的数据。\n\n验证：Release 真机构建通过；包内标识、iPad 支持、UIScene 配置、arm64 iPhoneOS 二进制、两份 Core ML 模型和 ZIP 完整性检查通过。UI 修复已在 iPadOS 27 模拟器中运行，相关四项组件测试通过。第三方签名后的真机安装尚未验证。\n\n附件同时提供 SHA-256 校验文件和构建信息。"
         },
         {
           "version": "1.9.1",
@@ -326,7 +344,7 @@
           "version": "1.9.1",
           "buildVersion": "1.9.1",
           "date": "2026-06-04T20:05:36Z",
-          "downloadURL": "https://github.com/StingGrey/eros_fe_ios/releases/download/v1.9.1-fix/Eros-FE_1.9.1-fix.ipa",
+          "downloadURL": "https://github.com/StingGrey/eros_fe_boitar/releases/download/v1.9.1-fix/Eros-FE_1.9.1-fix.ipa",
           "size": 23390767,
           "minOSVersion": "15.6",
           "localizedDescription": "### Bug Fixes\n\n- Fixed the sidebar/gallery tab scroll position being reset or snapping toward the top after closing the reader.\n- Improved scroll restoration timing when returning from secondary pages, reducing visible scroll jitter during route transitions.\n- Prevented transient layout offsets from overwriting the saved tab scroll position."
@@ -338,7 +356,7 @@
       },
       "version": "1.9.1",
       "versionDate": "2026-09-26T05:21:55Z",
-      "downloadURL": "https://github.com/StingGrey/eros_fe_ios/releases/download/v1.9.1-fix-20260926-upscale-ios/Eros-FE_1.9.1-fix_2026092604_unsigned.ipa",
+      "downloadURL": "https://github.com/StingGrey/eros_fe_boitar/releases/download/v1.9.1-fix-20260926-upscale-ios/Eros-FE_1.9.1-fix_2026092604_unsigned.ipa",
       "size": 37310253
     },
     {
@@ -351,6 +369,15 @@
       "category": "entertainment",
       "bundleIdentifier": "com.xycz.simple-live",
       "versions": [
+        {
+          "version": "1.13.4",
+          "buildVersion": "11304",
+          "date": "2026-11-29T09:34:13Z",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31996317,
+          "minOSVersion": "13.0",
+          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画"
+        },
         {
           "version": "1.13.3",
           "buildVersion": "11303",
@@ -386,25 +413,16 @@
           "size": 31256179,
           "minOSVersion": "13.0",
           "localizedDescription": "## 重点更新\r\n\r\n这次想了想，还是直接作为最新版发布吧，但是是最新版的test版本，对于一些1.12.8-pre的问题进行了修复，并提供了全平台发布。\r\n\r\n- 修复 Android、iOS、Windows、macOS、Linux 全屏播放锁定控制后无法重新解锁的问题。锁定时轻触播放器会短暂显示解锁按钮，再次点击即可解除锁定。\r\n- 修复 Windows、macOS、Linux 进入直播间后标题不可见的问题；桌面播放器现在会在视频上方显示直播间标题。\r\n- Windows“其他设置”新增 GPU 偏好：自动、省电/核显、高性能/NVIDIA 独显。修改后完全重启应用生效；这是系统偏好，不保证按适配器名称强制绑定。\r\n- 关注页直播封面改用 640x360 预览解码、独立缓存和销毁淘汰策略，降低大量关注或频繁刷新时的内存增长，相关反馈见 [issue #107](https://github.com/June6699/dart_simple_live/issues/107)。\r\n- 播放器新增直播流停滞 watchdog：播放位置连续无进度约 15 秒（持续 buffering 使用更长宽限）时进入有限次数的自动刷新和换线恢复，避免主播网络抖动时画面长时间卡住。\r\n- 移动端特别关注开播提醒提前请求通知权限并建立状态基线；应用进程仍存活时后台刷新可正常发出本地通知。应用被系统或用户强制结束后的推送仍需要服务端接入 FCM/APNs。\r\n- iOS 当前仍不支持系统画中画（PiP）；现有 `media_kit`/`floating` 播放链路没有可安全复用的原生 AVPlayer PiP 输出。\r\n- 修复新版 Flutter/Xcode 下的 macOS、iOS 发布构建兼容问题：固定 Apple 平台相关依赖版本，并将 macOS 应用入口迁移到当前 Swift 写法。\r\n- 修复快手直播状态误判：有效直播流 ID 不再因临时缺少播放地址被认定为下播；刷新时需要连续三次确认离线且没有有效播放证据才结束直播状态。\r\n- 修复 Windows、macOS、Linux 桌面端音量滑条点击后立即消失、鼠标移入后无法拖动和反复闪烁的问题。浮层遮罩及底层播放器鼠标离开事件不再关闭滑条，指针在滑条内时保持可交互，离开后保留 600ms 回移宽限。\r\n- 新增桌面端直播间音量快捷键：默认上方向键增加音量、下方向键减少音量，每次调整 5%，范围限制为 0% 至 100%，并持久化到播放器音量设置。\r\n- 将同步服务选择和连接方式设置移到“数据同步”页面；同步服务可在自建服务器、Cloudflare Worker 和自定义地址之间选择。\r\n- 同步连接方式改为本地代理端口输入：留空表示直连，只填写端口号（例如 `51888`）表示使用 `127.0.0.1:51888`，并兼容迁移旧的地址格式。\r\n- 桌面快捷键设置现在仅在 Windows、macOS、Linux 显示；重复分配按键时会保留原绑定并提示冲突。\r\n- 修复 Windows 窗口贴到屏幕边缘后重新启动出现约 8 像素间隙的问题，相关反馈见 [issue #99](https://github.com/June6699/dart_simple_live/issues/99)。\r\n- 修复部分 Android 设备播放一段时间后画面冻结但声音仍正常的问题；播放器会在检测到异常 Surface 时进行有限次数的恢复，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 后台或系统窗口切换期间定时关闭可能错过截止时间的问题；到点后会按绝对截止时间执行退出，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 手机在系统小窗、自由窗和分屏中退出横向播放全屏后仍保持横屏的问题：退出时先终止全屏状态，再明确恢复竖屏，避免厂商窗口回调重新请求横屏。平板及其他大屏设备保持系统自动方向，避免强制横竖屏或出现不必要的留黑。\r\n- 优化 Android 系统小窗、自由窗和分屏中横向直播的全屏切换：兼容不同厂商的窗口状态；从系统小窗展开回常规窗口后，会重新请求横屏并恢复沉浸式全屏。系统小窗的展开尺寸仍由系统控制。\r\n- iOS 新增默认开启的“原画省电优化”：保持原画码流、硬件解码和 ProMotion 高刷新率，只将输出纹理限制在当前屏幕物理像素范围内，减少 4K 原画缩放显示时的 GPU 与内存带宽开销；遇到兼容问题可在“直播间设置”中关闭。\r\n- 优化弹幕"
-        },
-        {
-          "version": "1.12.7",
-          "buildVersion": "11207",
-          "date": "2026-07-24T15:34:29Z",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.7/ios_no_sign.ipa",
-          "size": 31092611,
-          "minOSVersion": "13.0",
-          "localizedDescription": "本版本重点修复桌面端播放器快捷键在中文输入法下不响应的问题，并优化桌面端直播间切换时列表位置被重置的体验。\r\n\r\nTV 端对应版本见 `tv_v1.7.8`。\r\n\r\n## 重点更新\r\n\r\n- 修复 Windows、macOS、Linux 桌面端在中文输入法下，播放器快捷键需要切换到英文输入法才生效的问题。\r\n- 桌面端播放器快捷键改为按物理键识别，中文输入法开启时也可以直接使用 `F`、`D`、`M`、`R`、`C` 等快捷键。\r\n- 播放器区域使用快捷键时会拦截输入法候选框；搜索框、弹幕输入框、设置输入项等文本输入场景保持中文输入法正常工作。\r\n- 修复 Windows 桌面端弹幕在部分系统字体环境下可能显示成书法/繁体字体的问题，弹幕字体现在会使用微软雅黑兜底。\r\n- 修复桌面端全屏播放时，从右侧关注、观看历史、推荐等列表切换直播间后，列表偶发自动跳回顶部的问题；现在会尽量保持当前滚动位置。\r\n- 移动端与 TV 端同步检查了直播间切换列表逻辑，避免同类列表跳转体验退化。\r\n- 修复哔哩哔哩直播在弹幕信息接口异常时，误提示“获取直播间信息失败，可能需要验证”并阻止进入直播间的问题；现在会降级处理，优先保证直播间可以打开。\r\n- 优化斗鱼直播播放失败后的重试逻辑，失败重试时会重新获取斗鱼播放地址，减少临时 CDN 链接失效后反复打开同一失效地址的问题。\r\n- TV 对应版本补充关注页自动更新间隔设置修复：Android TV 使用预设档位，TV-Windows 保持可输入时间。\r\n- 修复抖音网页版直链和分享短链跳转：支持从分享文案提取链接、多级重定向，并且短链解析不携带用户 Cookie，导入 Cookie 后也可正常进入直播间。\r\n- 支持快手分享短链、网页直播链接和移动端直播链接解析，相关反馈见 discussion #88。\r\n- 修复快手搜索误把分类推荐内容当成直播间结果的问题；搜索主播或关键词时只保留真实直播间结果。\r\n- 修复快手直播间分享和复制链接使用内部直播流 ID、导致分享内容异常的问题，现在统一使用公开直播间网址。\r\n- 修复 Windows 点击直播间分享时，系统提示“无法为你显示所有共享方法”的问题；Windows 现在会直接复制直播间链接，其他平台继续使用系统分享。\r\n- 兼容新版 Visual Studio / CMake 的 Windows 打包流程，避免构建完成后安装步骤错误写入系统目录而导致打包失败。\r\n- 修复抖音自定义 Cookie 导致房间解析失败的问题，相关反馈见 issue #85。\r\n- 修复快手播放出现 `Error decoding audio.`、`no sound.` 等音频诊断时连续弹错和重复重连的问题，相关反馈见 issue #87。\r\n- 修复 Android 系统自由窗 / 分屏中双击全屏再退出后页面比例异常、重复画面或残留 Surface 的问题，相关反馈见 issue #86；系统自由窗和应用自身小窗现在分开处理。\r\n- 明确画中画支持范围：当前仅 Android 支持系统画中画；iOS 暂不支持画中画，`media-kit` 对 iOS/macOS 的播放支持不代表已提供系统画中画。\r\n- 桌面端新增“滑动调节音量/亮度”开关；关闭后不再响应两侧上下滑动，音量提示、滑条和全屏切换时的临时浮层也会及时清理。\r\n- 修复日志文件“保存”后得到 0 KB 空文件的问题；保存前会刷新日志写入，并按平台使用正确的文件写入方式。\r\n- Android 和 iOS 关闭多开同屏入口；普通桌面端保留多开能力。\r\n- 移动端播放器不再额外衰减内部音量，耳机音量由系统音量统一控制，减少音量拉满仍偏小或忽大忽小的情况。\r\n- 修复定时关闭在前后台切换、画中画和系统自由窗场景下计时或退出不可靠的问题；到点会按平台停止播放并释放相关资源，修改时长或关闭开关也会立即更新计时任务。\r\n- 调整关注页、主页、搜索和分类页面的直播卡片布局，改为固定等高网格和封面下方的信息排布，相关讨论见 discussion #76。\r\n- 修复哔哩哔哩接口触发 429 或返回空清晰度时的处理：保留有限重试并记录房间号、状态和响应摘要，获取失败时显示可重试提示，避免直播间黑屏。\r\n- 修复 Windows 全屏切换时的标题栏、最大化状态和闪动问题；退出全屏后恢复进入前的窗口状态。\r\n- 修复桌面端锁定播放器后锁图标持续悬停显示的问题，现在仅在屏幕边缘解锁区域显示。\r\n- 修复桌面端快速切换右侧关注主播时的异步竞态，过期请求不会更新当前直播间或已释放的播放器。\r\n- 补强播放器打开与恢复任务的并发保护：快速切房时会等待旧任务结束并丢弃过期回调；音量、亮度节流任务异常后也能正常释放，避免后续调节失效。\r\n- "
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.13.3",
-      "versionDate": "2026-11-08T13:17:59Z",
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
-      "size": 35414735
+      "version": "1.13.4",
+      "versionDate": "2026-11-29T09:34:13Z",
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+      "size": 31996317
     },
     {
       "name": "AirCard",
