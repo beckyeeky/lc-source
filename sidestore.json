@@ -15,14 +15,14 @@
       "category": "social",
       "versions": [
         {
-          "version": "12.39",
-          "buildVersion": "20",
-          "date": "2026-11-06T21:49:13Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
-          "size": 276966090,
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:48:50Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "size": 296052296,
           "minOSVersion": "15.0",
-          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was enabled\r\n- Fixed stale cached text overwriting others, causing text errors in the app\r\n- Fixed the padlock screen sometimes showing a black screen until a restart\r\n- Fixed the autoplay accessibility setting not respecting GIFs\r\n- Fixed the “No focus lost” option to never go back to the home tab\r\n- Fixed the app stopping audio when scrolling through muted videos on the timeline\r\n- Fixed the square avatar icon looking weird on Liquid Glass\r\n- Fixed verified users’ notifications not showing when the filter option was on\r\n- Fixed localization logic to be more durable and allow full sentence replacement\r\n\r\n## Localizations\r\n- Update Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/214\r\n- Complete and polish Arabic localization by @ipapplus in https://github.com/NeoFreeBird/app/pull/211\r\n- Updated Spanish translation for 7.3.0 by @polygonMicrosystems in https://github.com/NeoFreeBird/app/pull/193\r\n- Add Brazilian Portuguese localization by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/215\r\n- Update French translations for v7.3.0 by @jleroy in https://github.com/NeoFreeBird/app/pull/187\r\n- Add Turkish localization for new settings by @HsynKrkmz1991 in https://github.com/NeoFreeBird/app/pull/194\r\n- Add GitHub download warning to Localizable.strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/217\r\n- Update Russian localization",
-          "sha256": "5964aa23c060a7af64ad9c5c4c72f36a14090e7a5853590f8368807eb3f0cf34"
+          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://github.com/NeoFreeBird/app/pull/317\r\n\r\n## Fixes\r\n- Fixed the message bar not showing up on iPad\r\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\r\n- Fixed some issues with forced LTR mode\r\n- Updated how blocking the typing indicator works\r\n- Fixed XChat attachments not loading\r\n- Fixed a few stale keys with the web reply option\r\n- Fixed some small bugs in timeline filtering\r\n- Fixed the tweak not bypassing all sensitive media warnings by @lemonteaau in https://github.com/NeoFreeBird/app/pull/246\r\n- Fixed the app hiding the old Twitter logo by @so-5699 in https://github.com/NeoFreeBird/app/pull/286\r\n- Fixed the Dim theme not rendering some elements as white\r\n- Fixed a crash with custom fonts by @so-5699 in https://github.com/NeoFreeBird/app/pull/270\r\n- Fixed longer tweets (only for X Premium users) not being able to be sent\r\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\r\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\r\n- Fixed major network stalls (should speed up the app considerably now) by @SeahDev in https://github.com/NeoFreeBird/app/pull/292\r\n- Fixed the dim theme so that it no longer needs a restart to take effect by @jleroy in https://github.com/NeoFreeBird/app/pull/278\r\n- Fixed the app being extremely slow when run in LiveContainer\r\n- Fixed the web login option not ",
+          "sha256": "b0d39f6614ada714c11dea14e9850640db02052a2993bb384e6d544b96049c11"
         }
       ],
       "appPermissions": {
@@ -49,23 +49,26 @@
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
           "NSCameraUsageDescription": "Capture and post photos and videos from X.",
-          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
-          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
-          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
           "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
-          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
           "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
-          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
+          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
         }
       },
-      "version": "12.39",
-      "versionDate": "2026-11-06T21:49:13Z",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
-      "size": 276966090
+      "version": "12.46.1",
+      "versionDate": "2026-11-30T17:48:50Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "size": 296052296
     },
     {
       "name": "PiliPlus",

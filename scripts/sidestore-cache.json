@@ -514,5 +514,54 @@
       }
     },
     "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/com.xycz.simple-live.png"
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.46.1",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "size": 296052296,
+    "sha256": "b0d39f6614ada714c11dea14e9850640db02052a2993bb384e6d544b96049c11",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+        "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
+      }
+    },
+    "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/com.atebits.Tweetie2.png"
   }
 }

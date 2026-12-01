@@ -16,6 +16,24 @@
       "category": "social",
       "versions": [
         {
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:48:50Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "size": 296052296,
+          "minOSVersion": "15.0",
+          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://github.com/NeoFreeBird/app/pull/317\r\n\r\n## Fixes\r\n- Fixed the message bar not showing up on iPad\r\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\r\n- Fixed some issues with forced LTR mode\r\n- Updated how blocking the typing indicator works\r\n- Fixed XChat attachments not loading\r\n- Fixed a few stale keys with the web reply option\r\n- Fixed some small bugs in timeline filtering\r\n- Fixed the tweak not bypassing all sensitive media warnings by @lemonteaau in https://github.com/NeoFreeBird/app/pull/246\r\n- Fixed the app hiding the old Twitter logo by @so-5699 in https://github.com/NeoFreeBird/app/pull/286\r\n- Fixed the Dim theme not rendering some elements as white\r\n- Fixed a crash with custom fonts by @so-5699 in https://github.com/NeoFreeBird/app/pull/270\r\n- Fixed longer tweets (only for X Premium users) not being able to be sent\r\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\r\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\r\n- Fixed major network stalls (should speed up the app considerably now) by @SeahDev in https://github.com/NeoFreeBird/app/pull/292\r\n- Fixed the dim theme so that it no longer needs a restart to take effect by @jleroy in https://github.com/NeoFreeBird/app/pull/278\r\n- Fixed the app being extremely slow when run in LiveContainer\r\n- Fixed the web login option not "
+        },
+        {
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:48:33Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.0/NeoFreeBird-sideloaded-X_6.11.0_12.46.1.ipa",
+          "size": 296031429,
+          "minOSVersion": "15.0",
+          "localizedDescription": "# Version 6.11.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://github.com/NeoFreeBird/app/pull/317\r\n\r\n## Fixes\r\n- Fixed the message bar not showing up on iPad\r\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\r\n- Fixed some issues with forced LTR mode\r\n- Updated how blocking the typing indicator works\r\n- Fixed a few stale keys with the web reply option\r\n- Fixed some small bugs in timeline filtering\r\n- Fixed the tweak not bypassing all sensitive media warnings by @lemonteaau in https://github.com/NeoFreeBird/app/pull/246\r\n- Fixed the app hiding the old Twitter logo by @so-5699 in https://github.com/NeoFreeBird/app/pull/286\r\n- Fixed the Dim theme not rendering some elements as white\r\n- Fixed a crash with custom fonts by @so-5699 in https://github.com/NeoFreeBird/app/pull/270\r\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\r\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\r\n- Fixed the dim theme so that it no longer needs a restart to take effect by @jleroy in https://github.com/NeoFreeBird/app/pull/278\r\n- Fixed the app being extremely slow when run in LiveContainer\r\n\r\n## Localizations\r\n* Fix and expand Ukrainian settings localisation by @ytrav in https://github.com/NeoFreeBird/app/pull/235\r\n* Update Japanese localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/251\r\n* Revise GitHub download warning and add toast notifi"
+        },
+        {
           "version": "12.39",
           "buildVersion": "20",
           "date": "2026-11-06T21:49:13Z",
@@ -41,34 +59,16 @@
           "size": 273143491,
           "minOSVersion": "15.0",
           "localizedDescription": "# Version 7.3.0\r\n\r\n## New Features\r\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\r\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren’t possible to implement (see “Known Issues”)\r\n- Added an option to hide the \"Videos for you\" timeline module by @vancez in https://github.com/NeoFreeBird/app/pull/159\r\n- Hide the “Game” tab at the top of the timeline when a basketball game is ongoing\r\n- Added an option to reset settings\r\n- Added an option to use a custom color for the tint\r\n- Added a new split-view design for iPad which uses up the entire screen (instead of a stupid blown-up iPhone layout), allowing you to scroll the timeline in the left half and view an individual tweet or profile on the right half. This will not work on iPhone Duos since I do not have one to test this on, so right now it is hardcoded for iPads only.\r\n- Now hides the Money tab on profiles\r\n- Adds an option to hide the Quick Compose button (only on Liquid Glass)\r\n- Added a new method for blocking screenshot detection\r\n- Docs: explain how to open settings, build types and DEB architectures by @migdal-or in https://github.com/NeoFreeBird/app/pull/154\r\n\r\n## Fixes\r\n- Made the app icon changer load differently to prevent the app hanging\r\n- Fixed quote tweets not being filtered in the timeline\r\n- Fixed downloading voice messages\r\n- Fixed crashes and general slowdowns with web logins\r\n- Fixed fast block not working\r\n- Fixed the message button on tweets being clickable when hidden\r\n- Fixed certain ads appearing on the timeline\r\n- Fixed the custom font not appearing in a couple places\r\n\r\n## Known Issues\r\n- The tweet source label option has been removed (again). X seems hellbent on burning all traces of Twitter (unlike us), so this feature will stay removed unless there’s another endpoint that can be used. Please ping @orionblur on Twitter if you think you’ve found such an endpoint, and we can take it to DMs.\r\n- The “Keep th"
-        },
-        {
-          "version": "12.38.1",
-          "buildVersion": "2",
-          "date": "2026-10-28T18:15:53Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.10.0/NeoFreeBird-sideloaded-X_6.10.0_12.38.1.ipa",
-          "size": 273129858,
-          "minOSVersion": "15.0",
-          "localizedDescription": "# Version 6.10.0\r\n\r\n## New Features\r\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\r\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren’t possible to implement (see “Known Issues”)\r\n- Added an option to hide the \"Videos for you\" timeline module by @vancez in https://github.com/NeoFreeBird/app/pull/159\r\n- Hide the “Game” tab at the top of the timeline when a basketball game is ongoing\r\n- Added an option to reset settings\r\n- Added an option to use a custom color for the tint\r\n- Added a new split-view design for iPad which uses up the entire screen (instead of a stupid blown-up iPhone layout), allowing you to scroll the timeline in the left half and view an individual tweet or profile on the right half. This will not work on iPhone Duos since I do not have one to test this on, so right now it is hardcoded for iPads only.\r\n- Now hides the Money tab on profiles\r\n- Adds an option to hide the Quick Compose button (only on Liquid Glass)\r\n- Added a new method for blocking screenshot detection\r\n- Docs: explain how to open settings, build types and DEB architectures by @migdal-or in https://github.com/NeoFreeBird/app/pull/154\r\n\r\n## Fixes\r\n- Made the app icon changer load differently to prevent the app hanging\r\n- Fixed quote tweets not being filtered in the timeline\r\n- Fixed downloading voice messages\r\n- Fixed fast block not working\r\n- Fixed the message button on tweets being clickable when hidden\r\n- Fixed certain ads appearing on the timeline\r\n- Fixed the custom font not appearing in a couple places\r\n\r\n## Known Issues\r\n- The tweet source label option has been removed (again). X seems hellbent on burning all traces of Twitter (unlike us), so this feature will stay removed unless there’s another endpoint that can be used. Please ping @orionblur on Twitter if you think you’ve found such an endpoint, and we can take it to DMs.\r\n- The “Keep the navigation bar visible” toggle doesn’t work on Liqui"
-        },
-        {
-          "version": "12.33",
-          "buildVersion": "31",
-          "date": "2026-10-16T19:12:44Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.9.0/NeoFreeBird-sideloaded-X_6.9.0_12.33.ipa",
-          "size": 262409391,
-          "minOSVersion": "15.0",
-          "localizedDescription": "# Version 6.9.0\r\n\r\n## New Features\r\n- Added an option to choose the default reply sort\r\n- Updated X to 12.33\r\n- Added an option to hide retweets and quotes from the “For You” page\r\n- Added option to convert [t.co](http://t.co/) links and remove link tracking by @PEEKPerformer in https://github.com/NeoFreeBird/app/pull/135\r\n- Updated NFB settings to use the new settings design. You now hold the bird (or X) on the For You page to access NFB settings\r\n- Brought back the Tweet source labels!\r\n- Removed the “Money” tab\r\n- Enabling the option to hide views now also hides it in the tweet footer.\r\n\r\n## Fixes\r\n- NeoFreeBird now more reliably filters out video ads\r\n- Fixed hiding both the “Follow” and “Message” button on tweets by @sekiranunn in https://github.com/NeoFreeBird/app/pull/140\r\n- Tweaked the wording of the “Reply in web view” option to highlight it’s a fallback by @PEEKPerformer in https://github.com/NeoFreeBird/app/pull/138\r\n- Added localization support for the “Show quote numbers option”\r\n\r\n## Localizations\r\n* Update Japanese localization for in-app browser text by @so-5699 in https://github.com/NeoFreeBird/app/pull/130\r\n* Update French localization by @jleroy in https://github.com/NeoFreeBird/app/pull/132\r\n* Update Japanese localization for reply sorting options by @so-5699 in https://github.com/NeoFreeBird/app/pull/136\r\n* Update Arabic localization by @ipapplus in https://github.com/NeoFreeBird/app/pull/139\r\n* Update Turkish localization by @Huseyin-Korkmaz in https://github.com/NeoFreeBird/app/pull/142\r\n\r\n## New Contributors\r\n* @so-5699 made their first contribution in https://github.com/NeoFreeBird/app/pull/130\r\n* @jleroy made their first contribution in https://github.com/NeoFreeBird/app/pull/132\r\n* @PEEKPerformer made their first contribution in https://github.com/NeoFreeBird/app/pull/135\r\n* @ipapplus made their first contribution in https://github.com/NeoFreeBird/app/pull/139\r\n* @Huseyin-Korkmaz made their first contribution in https://github.com/NeoFreeB"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "12.39",
-      "versionDate": "2026-11-06T21:49:13Z",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
-      "size": 276966090
+      "version": "12.46.1",
+      "versionDate": "2026-11-30T17:48:50Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "size": 296052296
     },
     {
       "name": "PiliPlus",
