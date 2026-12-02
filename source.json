@@ -614,6 +614,71 @@
       "versionDate": "2026-07-23T10:35:57Z",
       "downloadURL": "https://github.com/CielDevApp/CortEX/releases/download/v02a-f47/EhViewer-v02a-f47.ipa",
       "size": 11496520
+    },
+    {
+      "bundleIdentifier": "sb.moe.quickcover",
+      "name": "秒遮 QuickCover",
+      "developerName": "zxfccmm4",
+      "subtitle": "端侧 iOS 26+ 隐私打码，图片不离开手机",
+      "localizedDescription": "面向 iOS 26+ 的本地隐私打码工具。自动识别人脸、号码、二维码等，支持 Apple Intelligence 语义补充；全程离线，原图不被修改。官方发布的是未签名自检包 IPA。仓库未放置许可证。",
+      "iconURL": "https://raw.githubusercontent.com/zxfccmm4/QuickCover/main/QuickCover/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4A90E2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "9",
+          "date": "2026-11-29T04:16:08Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
+          "size": 31698023,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n<details>\n<summary>查看本次提交记录（1 条）</summary>\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n</details>\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "8",
+          "date": "2026-11-29T02:07:25Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-8/QuickCover-1.2-8-selfcheck.ipa",
+          "size": 31694332,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **中文语义隐私 NER 模型包应用内一键下载**：支持在「识别与隐私 → 中文语义隐私 NER」页面直接点击「一键下载官方模型包 (~45 MB)」从 GitHub Release 拉取 4-bit 量化中文 NER 模型包，内置实时进度条、下载大小显示与取消按钮；下载完成后自动校验 SHA-256 指纹并在本机编译部署，全程离线可用。\n\n### 优化与修复\n- **清晰的下载与本地导入双重引导**：修复 `URLSession` 下载 `.tmp` 临时文件未识别 ZIP 头导致解压分支绕过的隐患（改为校验扩展名与 `PK\\x03\\x04` 魔数双判断）；同时在操作区保留「从「文件」导入本地包…」与「前往 GitHub Release 下载页面」入口及中英文操作说明，方便弱网环境下手动导入。\n\n<details>\n<summary>查看本次提交记录（1 条）</summary>\n\n- [`fe20875`](https://github.com/zxfccmm4/QuickCover/commit/fe20875141f8bbfcfee150bca734a0056b4b06b1) chore(ios): add in-app NER model pack download and bump version to 1.2 (8)\n</details>\n\n完整代码对比：[`v1.2-7...v1.2-8`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-7...v1.2-8)\n\n## 构建与安装信息\n\n- 版本：1.2 (8)\n- 代码：[`fe20875`](https://github.com/zxfccmm4/QuickCover/commit/fe20875141f8bbfcfee150bca734a0056b4b06b1)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-8-selfcheck.ipa`（30M）\n- SHA-256：`4a91ad199192fd211c7fece33de9a0e52f6cd7e52a188c8ba496add18c47319b`\n- 这次构建：[#22](https://github.com/zxfccmm4/QuickCover/actions/runs/46213996992)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
+        },
+        {
+          "version": "1.2",
+          "buildVersion": "7",
+          "date": "2026-11-29T01:09:42Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-7/QuickCover-1.2-7-selfcheck.ipa",
+          "size": 31672498,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **端侧双引擎 OCR（Apple Vision + PP-OCRv4 Mobile）**：内置约 7.7 MB 的 FP16 PP-OCRv4 检测与识别 CoreML 模型及 6,623 字符字典，支持在设置中切换「仅 Apple Vision / 智能双引擎 / 始终双引擎」，显著提升低清压缩截图、表格与斜字召回率；长截图自动分块高精度 OCR，避免超长图缩放漏字。\n- **内置实景车牌模型与 2D 版面/头像检测**：内置约 6 MB FP16 YOLOv8n 端侧车牌检测模型，结合零模型 2D 版面键值对重建（精准匹配两字中文姓名、收件地址等）、聊天顶栏与头像自动检测，以及 `NSDataDetector` / `NLTagger` 与 GB 11643 / Luhn 校验规则。\n- **离线中文 NER 增强包按需导入**：支持通过「文件 / 隔空投送」离线导入 4-bit 量化中文实体识别模型包（`QuickCoverChineseNER-pack.zip`，约 44.75 MB，SHA-256 `ef0b1d04c852f149085228902fd72f344c45c18993ad86e59bb5b36b935e1d8c`），内置纯 Swift `Compression` 解压、`WordPieceTokenizer` 与 SHA-256 校验，100% 本地推理不联网。\n- **零误糊画布虚线候选框与本地隐私词库**：疑似人名、昵称与金额默认不强制打码，在画布上以虚线框提示，点一下即遮；支持本地维护「始终自动遮住」与「永不自动遮住（白名单）」词库。\n\n### 优化\n- **Apple iOS 26 风格「识别与隐私」设置页**：将本地识别引擎与隐私词库入口迁移至图库首页右上角设置按钮，按原生分组设置、29×29 圆角图标徽章、模型规格详情下钻页与独立词库管理页重构，完整适配浅色 / 深色模式与三语本地化。\n- **端侧模型转换工具链与测试覆盖**：新增 `tools/models/` 离线 CoreML 转换脚本与 `PrivacyUpgradeTests` 单元测试套件，验证 DBNet/CTC 解码、WordPiece 分词、ZIP/SHA-256 离线导入与三语资源完整性。\n\n<details>\n<summary>查看本次提交记录（1 条）</summary>\n\n- [`c3e1052`](https://github.com/zxfccmm4/QuickCover/commit/c3e1052adc84c43eba82ebef10acb7035981fed6) chore(ios): bump version to 1.2 (7) and update CHANGELOG for v1.2-7 release\n</details>\n\n完整代码对比：[`v1.1-6...v1.2-7`](https://github.com/zxfccmm4/QuickCover/compare/v1.1-6...v1.2-7)\n\n## 构建与安装信息\n\n- 版本：1.2 (7)\n- 代码：[`c3e1052`](https://github.com/zxfccmm4/QuickCover/commit/c3e1052adc84c43eba82ebef10acb7035981fed6)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-7-selfcheck.ipa`（30M）\n- SHA-256：`878fcc87c43ab04be5f13c2fbcb6e6a231fb2b52bc91c3764185aaac22f97d92`\n- 这次构建：[#21](https://github.com/zxfccmm4/QuickCover/actions/runs/46209440077)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
+        },
+        {
+          "version": "1.1",
+          "buildVersion": "6",
+          "date": "2026-11-28T13:49:22Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.1-6/QuickCover-1.1-6-selfcheck.ipa",
+          "size": 31671159,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **独立长截图拼接工作室（三栏液态玻璃架构）**：将主界面重构为「图库 / 拼长图 / 关于」原生 3-Tab 液态玻璃架构；全新「拼长图」Tab 支持多图纵向智能重叠去重拼接、横向并排拼接、录屏视频自动抽帧拼长图（标准 / 高精度），以及画布内逐像素接缝微调与一键直达导出。\n- **Apple 全系带壳截图与创意导出工作室**：全新统一导出工作室，提供「画幅 / 背景 / 外壳 / 版式 / 导出」五栏实时预览操作台；内置 2026 全系 29 款 Apple 设备外框（iPhone、iPad、MacBook、iMac、Studio Display、Mac mini、Mac Studio、Apple Watch、Apple TV），支持 15 种社交平台与 App Store 画幅预设、纯色/渐变/自定义图片背景、画面圆角/阴影/缩放调节，以及底部签名水印。\n- **Apple 原生「What’s New」更新介绍弹窗**：全新三段式更新弹窗（居中大标题与等宽数字版本胶囊 + 无外框分层 SF Symbols 语义色特性列表 + 固定磨砂底部操作栏），支持错峰弹簧入场动效与「减弱动态效果」适配、首次引导后防重叠延迟弹出、设备本地版本已读记录、关于页手动回看入口以及开发期调试强制预览开关。\n\n### 优化\n- **本地签名与 CI 构建解耦**：新增 `Signing.xcconfig` 并将私有 `LocalSigning.xcconfig` 加入 `.gitignore`，兼顾本机真机调试与 GitHub Actions 零签名自动打包。\n- **交互动效、三语本地化与测试覆盖**：新增 `AppleIntelligenceOrb` 与加载流光视觉组件，补齐长截图、带壳导出与 What’s New 简体中文 / 繁体中文 / 英文全量文案，并扩充 `WhatsNewTests`、`MaskRendererTests` 与 `TopBarHitTestTests` 单元测试覆盖。\n\n<details>\n<summary>查看本次提交记录（3 条）</summary>\n\n- [`b275d61`](https://github.com/zxfccmm4/QuickCover/commit/b275d618227ff8bd549ba36b3079811a64dfcd67) feat(ios): upgrade on-device privacy recognition, local CoreML OCR/NER models, and Settings UI\n- [`da5f7bc`](https://github.com/zxfccmm4/QuickCover/commit/da5f7bc4883a1ec1cf013ef3909bb0293ad6e6de) chore(ios): bump version to 1.1 (6) and update CHANGELOG for v1.1-6 release\n- [`442f0aa`](https://github.com/zxfccmm4/QuickCover/commit/442f0aa9ab8c6367b0321dcbb9ae52af45e6cf43) feat(ios): add long screenshot studio, Apple device frames, creative export, and What's New sheet\n</details>\n\n完整代码对比：[`v1.0-5...v1.1-6`](https://github.com/zxfccmm4/QuickCover/compare/v1.0-5...v1.1-6)\n\n## 构建与安装信息\n\n- 版本：1.1 (6)\n- 代码：[`b275d61`](https://github.com/zxfccmm4/QuickCover/commit/b275d618227ff8bd549ba36b3079811a64dfcd67)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.1-6-selfcheck.ipa`（30M）\n- SHA-256：`a7b434e550da95a96ffe5ddbce9676b6273d1400324f945630b7d9b4b009a9dd`\n- 这次构建：[#20](https://github.com/zxfccmm4/QuickCover/actions/runs/46208498570)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "5",
+          "date": "2026-11-28T00:51:55Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.0-5/QuickCover-1.0-5-selfcheck.ipa",
+          "size": 9506570,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **仿 Apple 图库首屏（选图再出工具）**：全面重构首屏为全宽无边框 3 列（大屏 5 列）原生照片网格，基于 `PHCachingImageManager` 与相册变化监听实现丝滑滚动与新增截图自动刷新，同时支持完全访问与「仅所选照片」权限；底部采用 iOS 26/27 液态玻璃悬浮胶囊在「全部照片 / 截图」间一键切换，剪贴板有图时自动浮现快捷粘贴按钮；扫描证件、文件与系统相册挑选收进右上角 `+` 液态玻璃菜单。\n- **完整 Unicode 16.0 全套 Emoji 表情库（1,906 个）**：内置全部 9 大官方分类（表情、人物、动物、美食、旅行、活动、物品、符号、旗帜）+ 隐私精选共 10 个滑动标签页，支持简体中文、繁体中文（自动归一化）与英文关键词实时搜索，以及系统表情键盘直接输入任意表情或肤色变体。\n\n### 优化\n- **底部样式托盘大幅瘦身**：将马赛克 / 斜条原先 3 层堆叠的控制条合并精简为最多 2 层超薄液态玻璃条（粒度循环按钮 + 12 款色板 + 固定原生 `ColorPicker` 共处一行），显著扩大照片编辑可视面积；选中照片推入纯黑暗房编辑页，支持原生左滑返回图库并保留原滚动位置。\n- **全应用 Apple HIG 视觉统一与微交互精修**：\n  - 引导页加入图标径向环境光晕、语义色圆角特性徽章与弹性入场动效。\n  - 导出页为「去掉位置信息」和「导出格式」补齐语义色前导图标块与对齐分割线，预览图右下角新增可长按对比原图标识。\n  - 逐项检查页补齐「遮住所有文字」图标对齐与分类色彩区分，底部 `StylePicker` 升级为 `matchedGeometryEffect` 滑动高亮与魔术消除虹彩描边；防盗水印页补齐三项参数语义图标；编辑器顶部计数胶囊新增数字滚动与盾牌弹跳反馈。\n\n<details>\n<summary>查看本次提交记录（2 条）</summary>\n\n- [`f52fa94`](https://github.com/zxfccmm4/QuickCover/commit/f52fa94d27ceaa626ff86bbc7bc9ec7fcebda7a1) chore(ios): bump build number to 5 and update CHANGELOG for v1.0-5 release\n- [`7961f50`](https://github.com/zxfccmm4/QuickCover/commit/7961f5014ea17efd972c2453a48824f9bd6d4905) feat(ios): redesign gallery after Apple Photos, import full 1,906-emoji library, and polish UI\n</details>\n\n完整代码对比：[`v1.0-4...v1.0-5`](https://github.com/zxfccmm4/QuickCover/compare/v1.0-4...v1.0-5)\n\n## 构建与安装信息\n\n- 版本：1.0 (5)\n- 代码：[`f52fa94`](https://github.com/zxfccmm4/QuickCover/commit/f52fa94d27ceaa626ff86bbc7bc9ec7fcebda7a1)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.0-5-selfcheck.ipa`（9.1M）\n- SHA-256：`d2fba1dee2df3b87489e525a33e455616dd889b75aef2aca1b4af78b6e4943a1`\n- 这次构建：[#18](https://github.com/zxfccmm4/QuickCover/actions/runs/46089824059)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2",
+      "versionDate": "2026-11-29T04:16:08Z",
+      "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
+      "size": 31698023
     }
   ],
   "news": []

@@ -329,6 +329,40 @@
       "versionDate": "2026-07-23T10:35:57Z",
       "downloadURL": "https://github.com/CielDevApp/CortEX/releases/download/v02a-f47/EhViewer-v02a-f47.ipa",
       "size": 11496520
+    },
+    {
+      "bundleIdentifier": "sb.moe.quickcover",
+      "name": "秒遮 QuickCover",
+      "developerName": "zxfccmm4",
+      "subtitle": "端侧 iOS 26+ 隐私打码，图片不离开手机",
+      "localizedDescription": "面向 iOS 26+ 的本地隐私打码工具。自动识别人脸、号码、二维码等，支持 Apple Intelligence 语义补充；全程离线，原图不被修改。官方发布的是未签名自检包 IPA。仓库未放置许可证。",
+      "iconURL": "https://raw.githubusercontent.com/zxfccmm4/QuickCover/main/QuickCover/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4A90E2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "9",
+          "date": "2026-11-29T04:16:08Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
+          "size": 31698023,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n<details>\n<summary>查看本次提交记录（1 条）</summary>\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n</details>\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+          "sha256": "8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+          "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+          "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+        }
+      },
+      "version": "1.2",
+      "versionDate": "2026-11-29T04:16:08Z",
+      "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
+      "size": 31698023
     }
   ],
   "news": []
