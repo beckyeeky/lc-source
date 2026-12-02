@@ -176,6 +176,20 @@
       "iconURL": "https://raw.githubusercontent.com/CielDevApp/CortEX/v02a-f47/EhViewer/Assets.xcassets/AppIcon.appiconset/icon_256.png",
       "tintColor": "#4A90E2",
       "category": "entertainment"
+    },
+    {
+      "repo": "zxfccmm4/QuickCover",
+      "bundleIdentifier": "sb.moe.quickcover",
+      "assetRegex": "^QuickCover-.*-selfcheck\\.ipa$",
+      "prerelease": false,
+      "name": "秒遮 QuickCover",
+      "developerName": "zxfccmm4",
+      "subtitle": "端侧 iOS 26+ 隐私打码，图片不离开手机",
+      "localizedDescription": "面向 iOS 26+ 的本地隐私打码工具。自动识别人脸、号码、二维码等，支持 Apple Intelligence 语义补充；全程离线，原图不被修改。官方发布的是未签名自检包 IPA。仓库未放置许可证。",
+      "iconURL": "https://raw.githubusercontent.com/zxfccmm4/QuickCover/main/QuickCover/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4A90E2",
+      "category": "utilities",
+      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
     }
   ]
 }

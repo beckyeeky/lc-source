@@ -563,5 +563,22 @@
       }
     },
     "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/com.atebits.Tweetie2.png"
+  },
+  "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa": {
+    "bundleIdentifier": "sb.moe.quickcover",
+    "version": "1.2",
+    "buildVersion": "9",
+    "minOSVersion": "26.0",
+    "size": 31698023,
+    "sha256": "8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+        "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+        "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+      }
+    },
+    "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/sb.moe.quickcover.png"
   }
 }
