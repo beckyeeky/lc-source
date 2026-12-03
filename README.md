@@ -9,15 +9,14 @@
 
 ## 两份订阅的区别
 
-- `source.json` 保持原有地址、应用、测试版／修复版别名和版本历史，不因这次 SideStore 适配而改变。
-- `sidestore.json` 从同一批下载链接独立生成，当前只选正式版／原包名条目。LiveContainer 配置中带 `bundleIdSuffix` 的测试版、修复分支不混入 SideStore；未改 IPA 本体的别名包名无法通过 SideStore 的真实包名校验。
-- 每个 SideStore 条目保留最新一个已验证的版本，使用 IPA 内 `Info.plist` 的真实包名、版本号、构建号和最低系统版本，不把 Release 标签冒充应用版本。
-- 自动读取主程序及扩展的签名权限键和隐私用途声明，计算下载 IPA 的 SHA-256。解析失败时保留该应用上一次的 SideStore 条目；新应用无法验证则暂不收录。不会关闭 SideStore 的安全检查。
-- 有效元数据按下载 URL 缓存，重复更新无需重下所有 IPA。新 URL 才重新检查；同 URL/大小的不可变发布资产由缓存保留原哈希。
+- 两份订阅共用正式版应用的最新版下载链接和候选版本历史。LiveContainer 同时提供配置了 `bundleIdSuffix` 的测试版与修复版别名。SideStore 要求订阅包名与 IPA 内包名一致，这些别名由 LiveContainer 提供。
+- SideStore 使用 IPA 内的真实包名、版本号、构建号和最低系统版本。遇到多个版本号和构建号均相同的 IPA，只保留最新发布的一份。
+- SideStore 对每个收录的 IPA 校验大小和 SHA-256，并合并已收录版本的主程序与扩展权限声明。历史 IPA 暂时无法验证时跳过并在下次更新重试。
+- 已验证的元数据按下载链接缓存。新链接、文件大小变化或源中提供的 SHA-256 变化会触发重新检查。
 
 ## 更新
 
-现有 `Update IPA source` 工作流每 6 小时及手动触发时依次生成两份订阅。ThreadsPulse 自动搬运发布新 Release 后也触发该工作流，因此会同步更新两份源。两者共用 IPA 下载资产，不使用 R2。
+`Update IPA source` 工作流每 6 小时运行，也支持手动触发。ThreadsPulse 搬运发布新 Release 后也会触发。工作流从同一份 LiveContainer 快照生成 SideStore 订阅，并在共有应用的最新版都通过校验后一起提交两份订阅。
 
 生成命令：
 

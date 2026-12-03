@@ -53,12 +53,45 @@ class SideStoreTests(unittest.TestCase):
             self.assertEqual((root/"source.json").read_bytes(),before)
             with patch.object(m,"metadata",side_effect=AssertionError("cache should prevent network")):m.generate(root)
 
-    def test_failed_new_download_keeps_previous_app(self):
+    def test_failed_latest_download_aborts_sync_and_keeps_previous_feed(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);app=self.setup_source(root)
             (root/"sidestore.json").write_text(json.dumps({"apps":[app]}))
-            with patch.object(m,"metadata",side_effect=ValueError("download failed")):m.generate(root)
+            with patch.object(m,"metadata",side_effect=ValueError("download failed")):
+                with self.assertRaisesRegex(ValueError, "Cannot synchronize latest IPA for Example"):
+                    m.generate(root)
             self.assertEqual(json.loads((root/"sidestore.json").read_text())["apps"],[app])
+            self.assertFalse((root / "scripts/sidestore-cache.json").exists())
+
+    def test_history_deduplicates_real_builds_and_merges_permissions(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            app = self.setup_source(root)
+            latest = app["versions"][0]
+            for name in ("duplicate", "older", "unavailable"):
+                app["versions"].append(dict(latest, downloadURL=f"https://example.org/{name}.ipa"))
+            (root / "source.json").write_text(json.dumps({"apps": [app]}))
+
+            entry = {"bundleIdentifier": "com.example", "version": "1.2.3", "buildVersion": "7",
+                     "minOSVersion": "16.0", "size": 100, "sha256": "a" * 64,
+                     "appPermissions": {"entitlements": ["camera"], "privacy": {"NSCameraUsageDescription": "Latest"}}}
+            duplicate = dict(entry, appPermissions={"entitlements": ["duplicate"], "privacy": {}})
+            older = dict(entry, buildVersion="6", minOSVersion="15.0", sha256="b" * 64,
+                         appPermissions={"entitlements": ["photos"],
+                                         "privacy": {"NSCameraUsageDescription": "Older",
+                                                     "NSPhotoLibraryUsageDescription": "Photos"}})
+            with patch.object(m, "metadata", side_effect=[(entry, None), (duplicate, None),
+                                                         (older, None), OSError("unavailable")]):
+                m.generate(root)
+
+            verified = json.loads((root / "sidestore.json").read_text())["apps"][0]
+            self.assertEqual(verified["downloadURL"], latest["downloadURL"])
+            self.assertEqual([v["buildVersion"] for v in verified["versions"]], ["7", "6"])
+            self.assertEqual(verified["versions"][1]["sha256"], "b" * 64)
+            self.assertEqual(verified["appPermissions"], {
+                "entitlements": ["camera", "photos"],
+                "privacy": {"NSCameraUsageDescription": "Latest", "NSPhotoLibraryUsageDescription": "Photos"},
+            })
 
     def test_refuse_empty_on_initial_failure(self):
         with tempfile.TemporaryDirectory() as d:

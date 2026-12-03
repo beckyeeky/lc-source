@@ -580,5 +580,487 @@
       }
     },
     "iconURL": "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/sb.moe.quickcover.png"
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v6.11.0/NeoFreeBird-sideloaded-X_6.11.0_12.46.1.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.46.1",
+    "buildVersion": "1",
+    "minOSVersion": "15.0",
+    "size": 296031429,
+    "sha256": "c361e30400d3ddb94f70cd934968ca7836723ec9ab8552d7af447e63e9e7dca9",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+        "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
+      }
+    }
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v6.10.1/NeoFreeBird-sideloaded-X_6.10.1_12.39.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.39",
+    "buildVersion": "20",
+    "minOSVersion": "15.0",
+    "size": 276955541,
+    "sha256": "e988e72b2251025f0438e278cba81413528380e918f42dc5291f27a442589987",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
+      }
+    }
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v7.3.0/NeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.38.1",
+    "buildVersion": "2",
+    "minOSVersion": "15.0",
+    "size": 273143491,
+    "sha256": "dad0bddd9a49e3aeeead6e3d0dee73bd47f46b83b0d2e9822dee9417eae1dc99",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
+      }
+    }
+  },
+  "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa": {
+    "bundleIdentifier": "com.example.piliplus",
+    "version": "2.2.0",
+    "buildVersion": "5598",
+    "minOSVersion": "15.0",
+    "size": 24933082,
+    "sha256": "b60cf81f7189787d912cba8f2a7d3dbadebcc415f16a50feee4fc7f8c9cd1471",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+        "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+        "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+        "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+      }
+    }
+  },
+  "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa": {
+    "bundleIdentifier": "com.example.piliplus",
+    "version": "2.2.0",
+    "buildVersion": "5590",
+    "minOSVersion": "15.0",
+    "size": 24914746,
+    "sha256": "becc6671e2557dc2b41176130125729396a9e9363d76ed73fc379ee932f2661e",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+        "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+        "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+        "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+      }
+    }
+  },
+  "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0/PiliPlus_ios_2.2.0%2B5580.ipa": {
+    "bundleIdentifier": "com.example.piliplus",
+    "version": "2.2.0",
+    "buildVersion": "5580",
+    "minOSVersion": "15.0",
+    "size": 24921912,
+    "sha256": "0347ddd64da484d342827df1b028ae90b1e6fc356a7514b5c4f268e01b363cb9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+        "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+        "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+        "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+      }
+    }
+  },
+  "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.2/PiliPlus_ios_2.1.6%2B5472.ipa": {
+    "bundleIdentifier": "com.example.piliplus",
+    "version": "2.1.6",
+    "buildVersion": "5472",
+    "minOSVersion": "15.0",
+    "size": 24353925,
+    "sha256": "6cccd84c5459fbefeef2683659e7dbe3d65a76243862525d24238303d9a341ee",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+        "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+        "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+        "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+      }
+    }
+  },
+  "https://github.com/open-ani/animeko/releases/download/v6.3.0/ani-6.3.0.ipa": {
+    "bundleIdentifier": "org.animeko.animeko",
+    "version": "6.3.0",
+    "buildVersion": "6.3.99",
+    "minOSVersion": "14.0",
+    "size": 46485035,
+    "sha256": "26c23902238298fd5e19ac62e3eeca9624f9f3e63f7fd5d63d1d0d0846a4e079",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV."
+      }
+    }
+  },
+  "https://github.com/open-ani/animeko/releases/download/v6.2.0/ani-6.2.0.ipa": {
+    "bundleIdentifier": "org.animeko.animeko",
+    "version": "6.2.0",
+    "buildVersion": "6.2.99",
+    "minOSVersion": "14.0",
+    "size": 45401084,
+    "sha256": "1c576ab9de2c8845f1547bd0047d9074f5eeb5244aa138172b734a18494838ef",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV."
+      }
+    }
+  },
+  "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa": {
+    "bundleIdentifier": "org.animeko.animeko",
+    "version": "6.1.0",
+    "buildVersion": "60100",
+    "minOSVersion": "14.0",
+    "size": 44425669,
+    "sha256": "1e0b822fa17679c5b1fe0667e4f36d9b0d419aff676648e1113006ec3d8994c4",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  "https://github.com/June6699/dart_simple_live/releases/download/v1.13.2/ios_no_sign.ipa": {
+    "bundleIdentifier": "com.xycz.simple-live",
+    "version": "1.13.2",
+    "buildVersion": "11302",
+    "minOSVersion": "13.0",
+    "size": 35118814,
+    "sha256": "7691dd4d86801e3726c903e69484e7a27031753eb3380c03f0d392b250036169",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码",
+        "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+        "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+        "NSPhotoLibraryUsageDescription": "保存图片至相册"
+      }
+    }
+  },
+  "https://github.com/June6699/dart_simple_live/releases/download/v1.13.1/ios_no_sign.ipa": {
+    "bundleIdentifier": "com.xycz.simple-live",
+    "version": "1.13.1",
+    "buildVersion": "11301",
+    "minOSVersion": "13.0",
+    "size": 35004780,
+    "sha256": "68db3607f47532844c377d3ead950a5cce67f32835320e3977ee97b4829fec03",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码",
+        "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+        "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+        "NSPhotoLibraryUsageDescription": "保存图片至相册"
+      }
+    }
+  },
+  "https://github.com/June6699/dart_simple_live/releases/download/v1.12.8/ios_no_sign.ipa": {
+    "bundleIdentifier": "com.xycz.simple-live",
+    "version": "1.12.8",
+    "buildVersion": "11208",
+    "minOSVersion": "13.0",
+    "size": 31256179,
+    "sha256": "d9e1df955ad9f3b3323dd41a0a2e41ee27b0ba33a5b87f6e5e5caaa1898e8d04",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码",
+        "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+        "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+        "NSPhotoLibraryUsageDescription": "保存图片至相册"
+      }
+    }
+  },
+  "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.1/AirCard-iOS.ipa": {
+    "bundleIdentifier": "com.mak5er.aircard",
+    "version": "1.3.1",
+    "buildVersion": "1.3.1",
+    "minOSVersion": "18.0",
+    "size": 4597510,
+    "sha256": "3fe8c922f8f3512a016e6961b4a94807b74e2634fa4ea9de1029d82191ee07d0",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "AirCard-iOS advertises an on-device pairing service so this iPhone can pair with itself, and connects to the local lockdown daemon to run the exploit.",
+        "NSPhotoLibraryUsageDescription": "AirCard-iOS needs photo access to apply custom card skins and passcode themes."
+      }
+    }
+  },
+  "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3/AirCard-iOS.ipa": {
+    "bundleIdentifier": "com.mak5er.aircard",
+    "version": "1.3",
+    "buildVersion": "1.3",
+    "minOSVersion": "18.0",
+    "size": 4452235,
+    "sha256": "c531991ef6c4df9a5bb530334eb0fc7bad5a58bc725cbc7326b5afca8fde9c6b",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "AirCard-iOS advertises an on-device pairing service so this iPhone can pair with itself, and connects to the local lockdown daemon to run the exploit.",
+        "NSPhotoLibraryUsageDescription": "AirCard-iOS needs photo access to apply custom card skins and passcode themes."
+      }
+    }
+  },
+  "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.2.5/AirCard-iOS.ipa": {
+    "bundleIdentifier": "com.mak5er.aircard",
+    "version": "1.2.5",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
+    "size": 4180858,
+    "sha256": "8a36aef779a7f2ce18aa0e7e5ab3596b1ebe5be3f3f0376fc7bff5173f36acb6",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "AirCard-iOS advertises an on-device pairing service so this iPhone can pair with itself, and connects to the local lockdown daemon to run the exploit.",
+        "NSPhotoLibraryUsageDescription": "AirCard-iOS needs photo access to apply custom card skins and passcode themes."
+      }
+    }
+  },
+  "https://github.com/CielDevApp/CortEX/releases/download/v02a-f45/EhViewer-v02a-f45.ipa": {
+    "bundleIdentifier": "com.kanayayuutou.CortEX",
+    "version": "1.0",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
+    "size": 11486637,
+    "sha256": "6a120b772053fcec5539f8dd516d5c6b87686be39b7be83df519f4fd82654939",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "com.apple.developer.team-identifier",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "ISBN/EANバーコードを読み取って書籍をウィッシュリストに追加するために使用します。",
+        "NSFaceIDUsageDescription": "アプリのロック解除に使用します"
+      }
+    }
+  },
+  "https://github.com/CielDevApp/CortEX/releases/download/v02a-f44/EhViewer-v02a-f44.ipa": {
+    "bundleIdentifier": "com.kanayayuutou.CortEX",
+    "version": "1.0",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
+    "size": 11486615,
+    "sha256": "448b50e0f922dbf0c1f74baaea3ef6d6ce626a5ba498793847861fe0c1341f84",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "com.apple.developer.team-identifier",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "ISBN/EANバーコードを読み取って書籍をウィッシュリストに追加するために使用します。",
+        "NSFaceIDUsageDescription": "アプリのロック解除に使用します"
+      }
+    }
+  },
+  "https://github.com/CielDevApp/CortEX/releases/download/v02a-f43/EhViewer-v02a-f43.ipa": {
+    "bundleIdentifier": "com.kanayayuutou.CortEX",
+    "version": "1.0",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
+    "size": 11480134,
+    "sha256": "273b6402e32185f729e74dc1e6d5a26251cdde82bf8ad9af7518ee6040e0fb0b",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "com.apple.developer.team-identifier",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "ISBN/EANバーコードを読み取って書籍をウィッシュリストに追加するために使用します。",
+        "NSFaceIDUsageDescription": "アプリのロック解除に使用します"
+      }
+    }
+  },
+  "https://github.com/CielDevApp/CortEX/releases/download/v02a-f42/EhViewer-v02a-f42.ipa": {
+    "bundleIdentifier": "com.kanayayuutou.CortEX",
+    "version": "1.0",
+    "buildVersion": "1",
+    "minOSVersion": "18.0",
+    "size": 11474226,
+    "sha256": "223aa773d39024549d7c69c195f0d3c979191960e541d20db913003048753085",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "com.apple.developer.team-identifier",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "ISBN/EANバーコードを読み取って書籍をウィッシュリストに追加するために使用します。",
+        "NSFaceIDUsageDescription": "アプリのロック解除に使用します"
+      }
+    }
+  },
+  "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-8/QuickCover-1.2-8-selfcheck.ipa": {
+    "bundleIdentifier": "sb.moe.quickcover",
+    "version": "1.2",
+    "buildVersion": "8",
+    "minOSVersion": "26.0",
+    "size": 31694332,
+    "sha256": "4a91ad199192fd211c7fece33de9a0e52f6cd7e52a188c8ba496add18c47319b",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+        "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+        "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+      }
+    }
+  },
+  "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-7/QuickCover-1.2-7-selfcheck.ipa": {
+    "bundleIdentifier": "sb.moe.quickcover",
+    "version": "1.2",
+    "buildVersion": "7",
+    "minOSVersion": "26.0",
+    "size": 31672498,
+    "sha256": "878fcc87c43ab04be5f13c2fbcb6e6a231fb2b52bc91c3764185aaac22f97d92",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+        "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+        "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+      }
+    }
+  },
+  "https://github.com/zxfccmm4/QuickCover/releases/download/v1.1-6/QuickCover-1.1-6-selfcheck.ipa": {
+    "bundleIdentifier": "sb.moe.quickcover",
+    "version": "1.1",
+    "buildVersion": "6",
+    "minOSVersion": "26.0",
+    "size": 31671159,
+    "sha256": "a7b434e550da95a96ffe5ddbce9676b6273d1400324f945630b7d9b4b009a9dd",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+        "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+        "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+      }
+    }
+  },
+  "https://github.com/zxfccmm4/QuickCover/releases/download/v1.0-5/QuickCover-1.0-5-selfcheck.ipa": {
+    "bundleIdentifier": "sb.moe.quickcover",
+    "version": "1.0",
+    "buildVersion": "5",
+    "minOSVersion": "26.0",
+    "size": 9506570,
+    "sha256": "d2fba1dee2df3b87489e525a33e455616dd889b75aef2aca1b4af78b6e4943a1",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "QuickCover uses the camera to scan documents and ID cards for on-device privacy masking. Images never leave your phone.",
+        "NSPhotoLibraryAddUsageDescription": "QuickCover saves the covered image to Photos.",
+        "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
+      }
+    }
   }
 }

@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a separate SideStore feed from real IPA metadata (stdlib only).
-Keeps the existing LiveContainer feed unchanged. Only canonical non-alias apps
-are selected, with one latest version to avoid duplicate version/build IDs.
-"""
-import copy
+"""Generate the SideStore feed from the LiveContainer snapshot and verified IPAs."""
 import hashlib
 import json
 from pathlib import Path
@@ -123,6 +119,69 @@ def write_json(path, data):
     temp.replace(path)
 
 
+def verified_entry(version, bundle_id, cache, icon_path=None):
+    url = version["downloadURL"]
+    expected_size = version["size"]
+    expected_sha = version.get("sha256")
+    entry = cache.get(url)
+    icon = None
+    if (entry is None or entry["size"] != expected_size
+            or (expected_sha and entry["sha256"] != expected_sha)):
+        print("Inspect real IPA:", url, flush=True)
+        entry, icon = metadata(url, expected_size, expected_sha)
+    if entry["bundleIdentifier"] != bundle_id:
+        raise ValueError(f"Expected bundle ID {bundle_id}, got {entry['bundleIdentifier']}")
+    if icon_path is not None and icon:
+        icon_path.parent.mkdir(exist_ok=True)
+        icon_path.write_bytes(icon)
+    cache[url] = entry
+    return entry
+
+
+def verified_app(item, cache, root):
+    bundle_id = item["bundleIdentifier"]
+    app = dict(item)
+    versions, seen_versions = [], set()
+    entitlements, privacy = set(), {}
+    icon_path = root / "icons" / (bundle_id + ".png")
+
+    for index, version in enumerate(item["versions"]):
+        try:
+            entry = verified_entry(version, bundle_id, cache,
+                                   icon_path if index == 0 and not app.get("iconURL") else None)
+        except Exception as error:
+            if index == 0:
+                raise ValueError(f"Cannot synchronize latest IPA for {item['name']}: {error}") from error
+            print(f"WARNING: skipping historical IPA {version['downloadURL']}: {error}", file=sys.stderr)
+            continue
+
+        version_id = (entry["version"], entry["buildVersion"])
+        if version_id in seen_versions:
+            continue
+        seen_versions.add(version_id)
+        verified = dict(version)
+        for key in ("version", "buildVersion", "minOSVersion", "size", "sha256"):
+            verified[key] = entry[key]
+        versions.append(verified)
+
+        # SideStore stores permissions at app level, so include keys from every published version.
+        permissions = entry["appPermissions"]
+        entitlements.update(permissions["entitlements"])
+        for key, description in permissions["privacy"].items():
+            privacy.setdefault(key, description)
+
+    if not app.get("iconURL"):
+        if not icon_path.is_file():
+            raise ValueError(f"No usable app icon for {item['name']}")
+        app["iconURL"] = f"https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/{icon_path.name}"
+    app["appPermissions"] = {"entitlements": sorted(entitlements), "privacy": privacy}
+    app["versions"] = versions
+    latest = versions[0]
+    app.update(version=latest["version"], versionDate=latest["date"],
+               downloadURL=latest["downloadURL"], size=latest["size"])
+    return app
+
+
 def generate(root=ROOT):
     source = json.loads((root / "source.json").read_text())
     config = json.loads((root / "sources.json").read_text())
@@ -132,51 +191,18 @@ def generate(root=ROOT):
     alias_names = {a["name"] for a in config["apps"] if a.get("bundleIdSuffix")}
     cache_path = root / "scripts/sidestore-cache.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
-    previous_path = root / "sidestore.json"
-    previous = json.loads(previous_path.read_text()) if previous_path.exists() else {"apps": []}
-    previous_by_id = {a["bundleIdentifier"]: a for a in previous["apps"]}
     apps, seen_ids = [], set()
     for item in source["apps"]:
         if item["name"] in alias_names or item["bundleIdentifier"] in alias_ids:
             print("Skip LiveContainer alias:", item["name"]); continue
         if not item.get("versions"): continue
-        version = item["versions"][0]
-        url = version["downloadURL"]
-        try:
-            if url not in cache:
-                print("Inspect real IPA:", item["name"], flush=True)
-                entry, icon = metadata(url, version["size"], version.get("sha256"))
-                if entry["bundleIdentifier"] != item["bundleIdentifier"]:
-                    raise ValueError("Source ID differs from actual IPA")
-                if icon:
-                    (root / "icons").mkdir(exist_ok=True)
-                    (root / "icons" / (entry["bundleIdentifier"] + ".png")).write_bytes(icon)
-                    entry["iconURL"] = "https://raw.githubusercontent.com/beckyeeky/lc-source/main/icons/" + entry["bundleIdentifier"] + ".png"
-                cache[url] = entry
-            entry = cache[url]
-            if entry["size"] != version["size"]: raise ValueError("Cached size differs")
-            if version.get("sha256") and entry["sha256"] != version["sha256"]:
-                raise ValueError("Cached SHA256 differs")
-            app = copy.deepcopy(item)
-            app["bundleIdentifier"] = entry["bundleIdentifier"]
-            app["appPermissions"] = entry["appPermissions"]
-            if not app.get("iconURL"):
-                if not entry.get("iconURL"): raise ValueError("No usable app icon")
-                app["iconURL"] = entry["iconURL"]
-            v = copy.deepcopy(version)
-            for k in ("version", "buildVersion", "minOSVersion", "size", "sha256"): v[k] = entry[k]
-            app["versions"] = [v]
-            app.update(version=v["version"], versionDate=v["date"], downloadURL=url, size=v["size"])
-        except Exception as error:
-            print("WARNING: retaining previous SideStore app:", item["name"], str(error), file=sys.stderr)
-            app = previous_by_id.get(item["bundleIdentifier"])
-            if app is None: continue
-        if app["bundleIdentifier"] in seen_ids: raise ValueError("Duplicate real bundle identifier")
-        seen_ids.add(app["bundleIdentifier"])
-        apps.append(app)
+        if item["bundleIdentifier"] in seen_ids:
+            raise ValueError("Duplicate real bundle identifier: " + item["bundleIdentifier"])
+        seen_ids.add(item["bundleIdentifier"])
+        apps.append(verified_app(item, cache, root))
     if not apps: raise ValueError("Refusing to publish an empty SideStore source")
     result = {"name": "My SideStore Source", "identifier": "io.github.beckyeeky.sidestore",
-              "subtitle": "SideStore 独立源 · 正式版 · 真实 IPA 元数据",
+              "subtitle": "与 LiveContainer 同步的正式版和历史版本",
               "websiteURL": "https://github.com/beckyeeky/lc-source", "apps": apps, "news": []}
     write_json(cache_path, cache)
     write_json(root / "sidestore.json", result)
