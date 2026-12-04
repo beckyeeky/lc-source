@@ -1062,5 +1062,80 @@
         "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
       }
     }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "4.3.0",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 22479916,
+    "sha256": "8f2f4f86f2422249ce23ce807527c8d1b9abcece14db3384f248d391b3f29f33",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses the local network to pair this device and to share files with Web Manager.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "4.2.0",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 22247678,
+    "sha256": "4beef4f60263ccd949a9519a73abdb4984f5844a095b9b1e2a45b2512e31f6a0",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses the local network to pair this device and to share files with Web Manager.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v4.1.0/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "4.1.0",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 22041701,
+    "sha256": "1d646d0b21b2c27c43b632c663ebfda3f185dd0d9c137ed3e76596f2dbab7540",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses your local network to transfer IPAs and tweaks to this device over the Web Manager server.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v4.0.0/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "4.0.0",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 21967290,
+    "sha256": "5a3626559481db350c79882959c76ee37ff5110ec6b8fae4202f93d8cf309d94",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses your local network to transfer IPAs and tweaks to this device over the Web Manager server.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v3.0.1/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "3.0.1",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 18082648,
+    "sha256": "cd7d836215d6aa059d404f4b18ef78af9943d44c394a96b937231da601c615b8",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses your local network to transfer IPAs and tweaks to this device over the Web Manager server.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
   }
 }
