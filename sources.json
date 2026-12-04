@@ -190,6 +190,20 @@
       "tintColor": "#4A90E2",
       "category": "utilities",
       "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
+    },
+    {
+      "repo": "faroukbmiled/RyukSign",
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "assetRegex": "^[Rr]yukSign\\.ipa$",
+      "prerelease": false,
+      "name": "RyukSign",
+      "developerName": "faroukbmiled",
+      "subtitle": "在设备上用自己的证书签名并安装 IPA",
+      "localizedDescription": "Feather 的衍生应用（GPL-3.0）。用自己的 .p12 / .mobileprovision 在设备上签名并安装应用，另有插件管理、文件传输/WebDAV、下载管理和源更新检查。官方发布包为未签名 IPA。本条目只收录 GitHub Releases 中的 RyukSign.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/main/repo-icon.png",
+      "tintColor": "#C96FAD",
+      "category": "utilities",
+      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
     }
   ]
 }

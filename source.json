@@ -679,6 +679,71 @@
       "versionDate": "2026-11-29T04:16:08Z",
       "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
       "size": 31698023
+    },
+    {
+      "bundleIdentifier": "ryuk2.anoxclan.com",
+      "name": "RyukSign",
+      "developerName": "faroukbmiled",
+      "subtitle": "在设备上用自己的证书签名并安装 IPA",
+      "localizedDescription": "Feather 的衍生应用（GPL-3.0）。用自己的 .p12 / .mobileprovision 在设备上签名并安装应用，另有插件管理、文件传输/WebDAV、下载管理和源更新检查。官方发布包为未签名 IPA。本条目只收录 GitHub Releases 中的 RyukSign.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/main/repo-icon.png",
+      "tintColor": "#C96FAD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-02T03:07:32Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "size": 22479916,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Identifier and Version editors\r\n- Added an Add Certificate shortcut when signing without a certificate\r\n- Added a confirmation before deleting a certificate\r\n- Added a Library Identifiers toggle in Signing Options\r\n\r\n### Improvements\r\n\r\n- Improved the Settings layout with clear sections and a new App Updates screen\r\n- Improved translations across alerts, notifications and Live Activities\r\n- Improved accessibility labels for icon buttons\r\n\r\n### Fixes\r\n\r\n- Fixed the library and certificates being wiped when the device is low on storage\r\n- Fixed changing the app icon on iPad\r\n- Fixed reordering or deleting certificates changing which certificate signs\r\n- Fixed unrelated apps showing up in the identifier picker\r\n- Fixed downloads getting stuck when saving the file fails\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.2.0...v4.3.0\r\n\r\n<sub>Built 2026-12-02 from [`720868e`](https://github.com/faroukbmiled/RyukSign/commit/720868eef407634ac0e101dcdafd53ec1c34c882)</sub>"
+        },
+        {
+          "version": "4.2.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-11-25T22:41:34Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
+          "size": 22247678,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## What's new in 4.2.0\r\n\r\n### New\r\n\r\n- Added on-device pairing on iOS 27, no computer needed for a pairing file\r\n- Added certificate reordering with Move to Top, used everywhere you pick a certificate\r\n- Added certificate search\r\n- Added Japanese translation by @kinboy56\r\n\r\n### Improvements\r\n\r\n- Improved installs to show progress while the app is sent to iOS\r\n\r\n### Fixes\r\n\r\n- Fixed installs failing after the SSL certificate renews\r\n- Fixed installs staying stuck halfway when iOS hides install progress\r\n- Fixed untranslated text in the Tweak Manager\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.1.0...v4.2.0\r\n\r\n<sub>Built 2026-11-25 from [`49ccb30`](https://github.com/faroukbmiled/RyukSign/commit/49ccb3040ad6cf9753a420a8619f33faa186ca31)</sub>"
+        },
+        {
+          "version": "4.1.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-11-18T16:37:57Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.1.0/RyukSign.ipa",
+          "size": 22041701,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## What's new in 4.1.0\n\n### New\n\n- Added Update All to Sources updates with search, a source picker for each app, and a choice to add, sign, or sign and install\n- Added long press actions to grouped updates, including Ignore Updates\n- Added a Versions to Delete option to Automatic Cleanup to also remove same or newer copies after installing\n- Added your Library's identifiers for the same app to the Identifier editor when signing\n\n### Improvements\n\n- Improved updates to keep the bundle identifier of your installed or signed copy, so they replace it instead of installing a second app\n\n### Fixes\n\n- Fixed apps missing their provisioning profile after signing and Remove Provisioning not working\n- Fixed large apps timing out or showing Failed while still installing\n- Fixed installs getting stuck halfway\n- Fixed tiny apps showing Failed after installing\n- Fixed the wrong app icon showing in Sources updates after another app finished updating\n- Fixed a black screen when using View in Sources from an update's source list\n\n\n## Install\n\n- Download **RyukSign.ipa** from the assets below and sign it, or\n- Add the RyukSign source to get updates in the app: `https://raw.githubusercontent.com/faroukbmiled/RyukSign/main/app-repo.json`\n\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.0.0...v4.1.0\n\n<sub>Built 2026-11-18 from [`fc365a3`](https://github.com/faroukbmiled/RyukSign/commit/fc365a31fb0981681a4d9a03ceabf344f53191ed)</sub>"
+        },
+        {
+          "version": "4.0.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-11-13T08:37:33Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.0.0/RyukSign.ipa",
+          "size": 21967290,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## What's new in 4.0.0\r\n\r\n### New\r\n\r\n- Added iPhone Duo support with a full screen layout and landscape when unfolded\r\n- Added an Enable iPhone Duo Support signing experiment\r\n- Added update choices: tapping Update lists every source that has the app with its version and description, and you can pin a source to update from it automatically\r\n- Added Update, View in Sources and Reset Update Source to the Library app menu\r\n- Added an Update line under Library apps that have a newer version, can be turned off from the Library filter menu\r\n- Added an Updates filter to the Library\r\n- Added update options in Settings › Sources: always take the newest version, skip the choice when only one source has the app, group updates by app and check on launch\r\n- Added offline sources: repositories open instantly from a saved copy, with refresh and cache options in Settings › Sources\r\n- Added favorite repositories, pinned in their own section at the top of Sources\r\n- Added sorting for repositories by name, app count or date added\r\n- Added app counts to repositories, can be turned off in Settings › Sources\r\n- Added news from every source to All Repositories, can be turned off in Settings › Sources\r\n- Added an option to delete older versions of an app after installing an update, kept by default\r\n- Added an on-device certificate for local installs, so installing no longer depends on a downloaded certificate\r\n- Added Detect Failed Installs in Installation settings, so updates iOS refuses show an error instead of completing\r\n- Added Minimum OS and entitlements to app info\r\n- Added a confirmation before installing from a link\r\n- Added Block Sandbox Escape and Remove App Groups signing options to protect against the bad_query and worse_query exploits\r\n\r\n### Improvements\r\n\r\n- Improved update checks: one row per Library app, the same count everywhere and faster checks on large sources\r\n- Improved installs: the app is packed at full priority and without compression\r\n- Improved install queues: a"
+        },
+        {
+          "version": "3.0.1",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-09-10T00:22:04Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v3.0.1/RyukSign.ipa",
+          "size": 18082648,
+          "minOSVersion": "16.0",
+          "localizedDescription": "🚀 **Automated Release**\r\n\r\n**Build Date:** 2026-09-10 01:17:55\r\n**Commit:** 844466cee6f212291913ba5216f8f19a9c016dea\r\n\r\n## 📦 Changes\r\n- Improved iPad layout for Add Source and Premium screens\r\n- Fixed dylib detection and tweak injection on more apps\r\n- Fixed app icon resolution on localized apps\r\n- Fixed duplicate dylib and Web Manager upload entries\r\n- Fixed file pickers and navigation reliability\r\n- Fixed Clear Cache After Installing not freeing space\r\n- Fixed Delete After Installing during batch installs\r\n- Fixed Automatic Cleanup not running after app closure\r\n\r\n## 📥 Download\r\nDownload the IPA file from the release assets below.\r\n\r\n---\r\n*This release was automatically generated*"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.3.0",
+      "versionDate": "2026-12-02T03:07:32Z",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+      "size": 22479916
     }
   ],
   "news": []
