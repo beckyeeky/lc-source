@@ -626,6 +626,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "10",
+          "date": "2026-12-07T01:58:59Z",
+          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.3-10/QuickCover-1.3-10-selfcheck.ipa",
+          "size": 23209381,
+          "minOSVersion": "26.0",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **1:1 超清无损样机与智能套壳引擎**：彻底移除旧版 588×1200 低分栅格图集（安装包瘦身约 8.6 MB），改用纯矢量 1:1 原生像素向外扩边合成，原图零缩水保持 Retina 锐度；提供「智能匹配 / 悬浮玻璃卡 / 窗口顶栏 / Apple 真机外壳」4 种模式与 5 大类 13 款全系 Apple 设备，支持 5 层连续曲率光学金属边框、侧边物理按键顶部锚定（超长图绝不拉伸变形）、横竖屏自动旋转、灵动岛开关与 `9:41` 满电满信号纯净状态栏一键替换。\n- **长图 OCR 避让智能切片**：新增小红书 `3:4`、Instagram `4:5`、竖屏 `9:16`、单屏高度与 `1:1` 方图切片预设；自动避开 OCR 文字行与隐私打码框间隙下刀，告别半行字截断，支持为每张切片单独套用卡片衬底与右上角 `1 / N` 页码角标。\n- **自适应主色光晕与真高斯模糊背景**：新增自动提取原图双主色柔光渐变与 `CoreImage` 真高斯模糊环境光背景；将渲染管线拆分为「隐私打码原图」与「套壳画幅单遍合成」两阶段，配合双层光学漫反射阴影，彻底消除画幅二次描边与套娃双重阴影。\n- **PDF / HEIC 多格式导出与 100% 缩放预览**：新增单页/多页高清 PDF 与 HEIC 格式、三档压缩画质与实时文件体积/像素尺寸显示；预览区支持两级缓存 60fps 滑杆调节、点击进入全屏双指 100% 细节放大与长图滚动检视，以及多切片横向翻页轮播。\n- **一键拷贝、长按快出与原图清理闭环**：导出页底部并列提供「存入相册 / 复制图片 / 分享」三按钮，编辑页右下角「导出」支持长按唤出快捷菜单（直接拷贝打码图、直接存到照片、智能套壳并拷贝）；保存至相册后若原图来自系统相册，自动浮现「顺手删除未打码原截图」轻量提示条。\n\n### 优化\n- **4 栏精简套壳与导出工作台**：将原先零散拥挤的参数重构为「套壳 / 背景与画幅 / 切片与水印 / 格式与隐私」4 栏卡片式工作台，补齐简中 / 繁中 / 英文三语全量文案，并扩充 1:1 像素保真、长键防拉伸、OCR 避让切片与多页 PDF 单元测试覆盖。\n\n<details>\n<summary>查看本次提交记录（2 条）</summary>\n\n- [`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3) chore(ios): update What's New, CHANGELOG, and bump version to 1.3 (10)\n- [`2c084de`](https://github.com/zxfccmm4/QuickCover/commit/2c084de556fe9b86ea6c54dc5339020ffafd2ad0) feat(ios): overhaul 1:1 optical device framing, smart OCR slicing, and export studio\n</details>\n\n完整代码对比：[`v1.2-9...v1.3-10`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-9...v1.3-10)\n\n## 构建与安装信息\n\n- 版本：1.3 (10)\n- 代码：[`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.3-10-selfcheck.ipa`（22M）\n- SHA-256：`555baee1a01405b28f0e737531d4b549be8bc4d972bd95096c637a2abfa68102`\n- 这次构建：[#24](https://github.com/zxfccmm4/QuickCover/actions/runs/47731493668)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
+        },
+        {
           "version": "1.2",
           "buildVersion": "9",
           "date": "2026-11-29T04:16:08Z",
@@ -660,25 +669,16 @@
           "size": 31671159,
           "minOSVersion": "26.0",
           "localizedDescription": "## 更新内容\n\n### 新增\n- **独立长截图拼接工作室（三栏液态玻璃架构）**：将主界面重构为「图库 / 拼长图 / 关于」原生 3-Tab 液态玻璃架构；全新「拼长图」Tab 支持多图纵向智能重叠去重拼接、横向并排拼接、录屏视频自动抽帧拼长图（标准 / 高精度），以及画布内逐像素接缝微调与一键直达导出。\n- **Apple 全系带壳截图与创意导出工作室**：全新统一导出工作室，提供「画幅 / 背景 / 外壳 / 版式 / 导出」五栏实时预览操作台；内置 2026 全系 29 款 Apple 设备外框（iPhone、iPad、MacBook、iMac、Studio Display、Mac mini、Mac Studio、Apple Watch、Apple TV），支持 15 种社交平台与 App Store 画幅预设、纯色/渐变/自定义图片背景、画面圆角/阴影/缩放调节，以及底部签名水印。\n- **Apple 原生「What’s New」更新介绍弹窗**：全新三段式更新弹窗（居中大标题与等宽数字版本胶囊 + 无外框分层 SF Symbols 语义色特性列表 + 固定磨砂底部操作栏），支持错峰弹簧入场动效与「减弱动态效果」适配、首次引导后防重叠延迟弹出、设备本地版本已读记录、关于页手动回看入口以及开发期调试强制预览开关。\n\n### 优化\n- **本地签名与 CI 构建解耦**：新增 `Signing.xcconfig` 并将私有 `LocalSigning.xcconfig` 加入 `.gitignore`，兼顾本机真机调试与 GitHub Actions 零签名自动打包。\n- **交互动效、三语本地化与测试覆盖**：新增 `AppleIntelligenceOrb` 与加载流光视觉组件，补齐长截图、带壳导出与 What’s New 简体中文 / 繁体中文 / 英文全量文案，并扩充 `WhatsNewTests`、`MaskRendererTests` 与 `TopBarHitTestTests` 单元测试覆盖。\n\n<details>\n<summary>查看本次提交记录（3 条）</summary>\n\n- [`b275d61`](https://github.com/zxfccmm4/QuickCover/commit/b275d618227ff8bd549ba36b3079811a64dfcd67) feat(ios): upgrade on-device privacy recognition, local CoreML OCR/NER models, and Settings UI\n- [`da5f7bc`](https://github.com/zxfccmm4/QuickCover/commit/da5f7bc4883a1ec1cf013ef3909bb0293ad6e6de) chore(ios): bump version to 1.1 (6) and update CHANGELOG for v1.1-6 release\n- [`442f0aa`](https://github.com/zxfccmm4/QuickCover/commit/442f0aa9ab8c6367b0321dcbb9ae52af45e6cf43) feat(ios): add long screenshot studio, Apple device frames, creative export, and What's New sheet\n</details>\n\n完整代码对比：[`v1.0-5...v1.1-6`](https://github.com/zxfccmm4/QuickCover/compare/v1.0-5...v1.1-6)\n\n## 构建与安装信息\n\n- 版本：1.1 (6)\n- 代码：[`b275d61`](https://github.com/zxfccmm4/QuickCover/commit/b275d618227ff8bd549ba36b3079811a64dfcd67)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.1-6-selfcheck.ipa`（30M）\n- SHA-256：`a7b434e550da95a96ffe5ddbce9676b6273d1400324f945630b7d9b4b009a9dd`\n- 这次构建：[#20](https://github.com/zxfccmm4/QuickCover/actions/runs/46208498570)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "5",
-          "date": "2026-11-28T00:51:55Z",
-          "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.0-5/QuickCover-1.0-5-selfcheck.ipa",
-          "size": 9506570,
-          "minOSVersion": "26.0",
-          "localizedDescription": "## 更新内容\n\n### 新增\n- **仿 Apple 图库首屏（选图再出工具）**：全面重构首屏为全宽无边框 3 列（大屏 5 列）原生照片网格，基于 `PHCachingImageManager` 与相册变化监听实现丝滑滚动与新增截图自动刷新，同时支持完全访问与「仅所选照片」权限；底部采用 iOS 26/27 液态玻璃悬浮胶囊在「全部照片 / 截图」间一键切换，剪贴板有图时自动浮现快捷粘贴按钮；扫描证件、文件与系统相册挑选收进右上角 `+` 液态玻璃菜单。\n- **完整 Unicode 16.0 全套 Emoji 表情库（1,906 个）**：内置全部 9 大官方分类（表情、人物、动物、美食、旅行、活动、物品、符号、旗帜）+ 隐私精选共 10 个滑动标签页，支持简体中文、繁体中文（自动归一化）与英文关键词实时搜索，以及系统表情键盘直接输入任意表情或肤色变体。\n\n### 优化\n- **底部样式托盘大幅瘦身**：将马赛克 / 斜条原先 3 层堆叠的控制条合并精简为最多 2 层超薄液态玻璃条（粒度循环按钮 + 12 款色板 + 固定原生 `ColorPicker` 共处一行），显著扩大照片编辑可视面积；选中照片推入纯黑暗房编辑页，支持原生左滑返回图库并保留原滚动位置。\n- **全应用 Apple HIG 视觉统一与微交互精修**：\n  - 引导页加入图标径向环境光晕、语义色圆角特性徽章与弹性入场动效。\n  - 导出页为「去掉位置信息」和「导出格式」补齐语义色前导图标块与对齐分割线，预览图右下角新增可长按对比原图标识。\n  - 逐项检查页补齐「遮住所有文字」图标对齐与分类色彩区分，底部 `StylePicker` 升级为 `matchedGeometryEffect` 滑动高亮与魔术消除虹彩描边；防盗水印页补齐三项参数语义图标；编辑器顶部计数胶囊新增数字滚动与盾牌弹跳反馈。\n\n<details>\n<summary>查看本次提交记录（2 条）</summary>\n\n- [`f52fa94`](https://github.com/zxfccmm4/QuickCover/commit/f52fa94d27ceaa626ff86bbc7bc9ec7fcebda7a1) chore(ios): bump build number to 5 and update CHANGELOG for v1.0-5 release\n- [`7961f50`](https://github.com/zxfccmm4/QuickCover/commit/7961f5014ea17efd972c2453a48824f9bd6d4905) feat(ios): redesign gallery after Apple Photos, import full 1,906-emoji library, and polish UI\n</details>\n\n完整代码对比：[`v1.0-4...v1.0-5`](https://github.com/zxfccmm4/QuickCover/compare/v1.0-4...v1.0-5)\n\n## 构建与安装信息\n\n- 版本：1.0 (5)\n- 代码：[`f52fa94`](https://github.com/zxfccmm4/QuickCover/commit/f52fa94d27ceaa626ff86bbc7bc9ec7fcebda7a1)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.0-5-selfcheck.ipa`（9.1M）\n- SHA-256：`d2fba1dee2df3b87489e525a33e455616dd889b75aef2aca1b4af78b6e4943a1`\n- 这次构建：[#18](https://github.com/zxfccmm4/QuickCover/actions/runs/46089824059)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.2",
-      "versionDate": "2026-11-29T04:16:08Z",
-      "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.2-9/QuickCover-1.2-9-selfcheck.ipa",
-      "size": 31698023
+      "version": "1.3",
+      "versionDate": "2026-12-07T01:58:59Z",
+      "downloadURL": "https://github.com/zxfccmm4/QuickCover/releases/download/v1.3-10/QuickCover-1.3-10-selfcheck.ipa",
+      "size": 23209381
     },
     {
       "bundleIdentifier": "ryuk2.anoxclan.com",
