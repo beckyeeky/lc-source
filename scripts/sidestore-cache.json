@@ -1153,5 +1153,152 @@
         "NSPhotoLibraryUsageDescription": "QuickCover reads your screenshots so it can open with the latest one already covered. Images never leave your phone."
       }
     }
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.51",
+    "buildVersion": "29",
+    "minOSVersion": "15.4",
+    "size": 268396838,
+    "sha256": "621e463f58004620ad7c29eb2f4bbd4c1aac3330465af27f604383c8841cee9d",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+        "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
+      }
+    }
+  },
+  "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.51",
+    "buildVersion": "29",
+    "minOSVersion": "15.4",
+    "size": 268417642,
+    "sha256": "2ac3ba4eda3cb62a41d21db7b7c921c4818bf810ec18051c1551bdeecbf2d253",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.applesignin",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.devicecheck.appattest-environment",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.carrier-constrained.app-optimized",
+        "com.apple.developer.networking.carrier-constrained.appcategory",
+        "com.apple.developer.pass-type-identifiers",
+        "com.apple.developer.payment-pass-provisioning",
+        "com.apple.developer.siri",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.filtering",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+        "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+        "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+        "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+        "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+        "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+        "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+        "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+        "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+        "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+        "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
+      }
+    }
+  },
+  "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16343957306/Threads_458.0.0_Pulse_1.35.1_sideload.ipa": {
+    "bundleIdentifier": "com.burbn.barcelona",
+    "version": "458.0.0",
+    "buildVersion": "1131985825",
+    "minOSVersion": "16.3",
+    "size": 135445174,
+    "sha256": "7c31645a759e50dc3860fc45ab333337a03007bb5b8f435ffb190ec157162987",
+    "appPermissions": {
+      "entitlements": [
+        "application-identifier",
+        "aps-environment",
+        "com.apple.developer.associated-appclip-app-identifiers",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.declared-age-range",
+        "com.apple.developer.team-identifier",
+        "com.apple.developer.usernotifications.communication",
+        "com.apple.developer.usernotifications.time-sensitive",
+        "com.apple.security.application-groups",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSLocationAlwaysUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
+        "NSCameraUsageDescription": "Threads uses your camera to do things like help you take photos when posting.",
+        "NSMotionUsageDescription": "This makes some features work. You can always change this later in Settings.",
+        "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
+        "NSAppleMusicUsageDescription": "Threads uses Apple Music access to connect your account and add songs you discover to your music library.",
+        "NSSpeechRecognitionUsageDescription": "Threads uses speech recognition on your device to turn what you say in a voice recording into captions.",
+        "NSLocationUsageDescription": "Select ok to make some features work. You can change this anytime in Settings.",
+        "NSMicrophoneUsageDescription": "Threads uses your microphone to do things like help you record audio when posting.",
+        "NSLocationWhenInUseUsageDescription": "Your location will be used to show places nearby, allowing you to tag a place on your post.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
+        "NSContactsUsageDescription": "This helps you and others find your friends and more.",
+        "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll."
+      }
+    }
+  },
+  "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa": {
+    "bundleIdentifier": "ryuk2.anoxclan.com",
+    "version": "4.4.0",
+    "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+    "minOSVersion": "16.0",
+    "size": 22580668,
+    "sha256": "779d10a568f2bd7e523dc0ac3d10d192143595563dda9697f62aa734d5116a43",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "RyukSign uses the local network to pair this device and to share files with Web Manager.",
+        "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
+      }
+    }
   }
 }

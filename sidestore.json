@@ -15,6 +15,16 @@
       "category": "social",
       "versions": [
         {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10T04:11:02Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
+          "size": 268396838,
+          "minOSVersion": "15.4",
+          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not working\r\n- Fixed the video timestamp option not working\r\n- Fixed the spaces bar leaving a blank spot when the option to hide it was on\r\n- Fixed sideloading through SideStore/AltStore\r\n- Fixed sensitive profiles and tweets being hidden\r\n- Fixed the default reply sorting always loading replies by relevancy by @asgeirtj in https://github.com/NeoFreeBird/app/pull/356\r\n- Fixed forced LTR breaking Arabic text\r\n- Fixed Liquid Glass breaking some accent colors in versions 12.50+\r\n- Fixed the reply sort order being broken when sorting by most liked\r\n- Fixed the custom tab bar not being locked in correctly\r\n- Fixed Fast Blocking not working\r\n\r\n## Localizations\r\n* QoL and new strings ES Localization update by @polygonMicrosystems in https://github.com/NeoFreeBird/app/pull/326\r\n* Update Brazilian Portuguese localization for vertical tab bar by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/324\r\n* Add vertical tab rail localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/329\r\n* zh-Hant to 7.4.0 by @mumuisdog in https://github.com/NeoFreeBird/app/pull/332\r\n* Update Brazilian Portuguese translation for timeline refresh confirmation by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/340\r\n* Add European Portuguese (pt-PT) localization for NeoFreeBird v7 by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/342\r\n* Add confirmation for timeline refr",
+          "sha256": "621e463f58004620ad7c29eb2f4bbd4c1aac3330465af27f604383c8841cee9d"
+        },
+        {
           "version": "12.46.1",
           "buildVersion": "1",
           "date": "2026-11-30T17:48:50Z",
@@ -33,16 +43,6 @@
           "minOSVersion": "15.0",
           "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was enabled\r\n- Fixed stale cached text overwriting others, causing text errors in the app\r\n- Fixed the padlock screen sometimes showing a black screen until a restart\r\n- Fixed the autoplay accessibility setting not respecting GIFs\r\n- Fixed the “No focus lost” option to never go back to the home tab\r\n- Fixed the app stopping audio when scrolling through muted videos on the timeline\r\n- Fixed the square avatar icon looking weird on Liquid Glass\r\n- Fixed verified users’ notifications not showing when the filter option was on\r\n- Fixed localization logic to be more durable and allow full sentence replacement\r\n\r\n## Localizations\r\n- Update Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/214\r\n- Complete and polish Arabic localization by @ipapplus in https://github.com/NeoFreeBird/app/pull/211\r\n- Updated Spanish translation for 7.3.0 by @polygonMicrosystems in https://github.com/NeoFreeBird/app/pull/193\r\n- Add Brazilian Portuguese localization by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/215\r\n- Update French translations for v7.3.0 by @jleroy in https://github.com/NeoFreeBird/app/pull/187\r\n- Add Turkish localization for new settings by @HsynKrkmz1991 in https://github.com/NeoFreeBird/app/pull/194\r\n- Add GitHub download warning to Localizable.strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/217\r\n- Update Russian localization",
           "sha256": "5964aa23c060a7af64ad9c5c4c72f36a14090e7a5853590f8368807eb3f0cf34"
-        },
-        {
-          "version": "12.38.1",
-          "buildVersion": "2",
-          "date": "2026-10-28T18:16:07Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.0/NeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa",
-          "size": 273143491,
-          "minOSVersion": "15.0",
-          "localizedDescription": "# Version 7.3.0\r\n\r\n## New Features\r\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\r\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren’t possible to implement (see “Known Issues”)\r\n- Added an option to hide the \"Videos for you\" timeline module by @vancez in https://github.com/NeoFreeBird/app/pull/159\r\n- Hide the “Game” tab at the top of the timeline when a basketball game is ongoing\r\n- Added an option to reset settings\r\n- Added an option to use a custom color for the tint\r\n- Added a new split-view design for iPad which uses up the entire screen (instead of a stupid blown-up iPhone layout), allowing you to scroll the timeline in the left half and view an individual tweet or profile on the right half. This will not work on iPhone Duos since I do not have one to test this on, so right now it is hardcoded for iPads only.\r\n- Now hides the Money tab on profiles\r\n- Adds an option to hide the Quick Compose button (only on Liquid Glass)\r\n- Added a new method for blocking screenshot detection\r\n- Docs: explain how to open settings, build types and DEB architectures by @migdal-or in https://github.com/NeoFreeBird/app/pull/154\r\n\r\n## Fixes\r\n- Made the app icon changer load differently to prevent the app hanging\r\n- Fixed quote tweets not being filtered in the timeline\r\n- Fixed downloading voice messages\r\n- Fixed crashes and general slowdowns with web logins\r\n- Fixed fast block not working\r\n- Fixed the message button on tweets being clickable when hidden\r\n- Fixed certain ads appearing on the timeline\r\n- Fixed the custom font not appearing in a couple places\r\n\r\n## Known Issues\r\n- The tweet source label option has been removed (again). X seems hellbent on burning all traces of Twitter (unlike us), so this feature will stay removed unless there’s another endpoint that can be used. Please ping @orionblur on Twitter if you think you’ve found such an endpoint, and we can take it to DMs.\r\n- The “Keep th",
-          "sha256": "dad0bddd9a49e3aeeead6e3d0dee73bd47f46b83b0d2e9822dee9417eae1dc99"
         }
       ],
       "appPermissions": {
@@ -85,10 +85,10 @@
           "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
         }
       },
-      "version": "12.46.1",
-      "versionDate": "2026-11-30T17:48:50Z",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
-      "size": 296052296
+      "version": "12.51",
+      "versionDate": "2026-12-10T04:11:02Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
+      "size": 268396838
     },
     {
       "name": "PiliPlus",
@@ -420,6 +420,16 @@
       "category": "social",
       "versions": [
         {
+          "version": "458.0.0",
+          "buildVersion": "1131985825",
+          "date": "2026-12-10T13:12:33Z",
+          "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16343957306/Threads_458.0.0_Pulse_1.35.1_sideload.ipa",
+          "size": 135445174,
+          "minOSVersion": "16.3",
+          "localizedDescription": "Unmodified sideload artifact from https://github.com/mumuisdog/ThreadsPulse/actions/runs/48424297756\nArtifact: 16343957306\nSHA-256: 7c31645a759e50dc3860fc45ab333337a03007bb5b8f435ffb190ec157162987\nMinimum iOS: 16.3\nIncludes extensions. Not device-tested. No noplugins variant.",
+          "sha256": "7c31645a759e50dc3860fc45ab333337a03007bb5b8f435ffb190ec157162987"
+        },
+        {
           "version": "457.0.0",
           "buildVersion": "1120612652",
           "date": "2026-11-28T10:11:21Z",
@@ -468,10 +478,10 @@
           "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll."
         }
       },
-      "version": "457.0.0",
-      "versionDate": "2026-11-28T10:11:21Z",
-      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-15252712785/Threads_457.0.0_Pulse_1.33.0_sideload.ipa",
-      "size": 131839567
+      "version": "458.0.0",
+      "versionDate": "2026-12-10T13:12:33Z",
+      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16343957306/Threads_458.0.0_Pulse_1.35.1_sideload.ipa",
+      "size": 135445174
     },
     {
       "bundleIdentifier": "com.kanayayuutou.CortEX",
@@ -595,6 +605,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.4.0",
+          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
+          "date": "2026-12-10T08:58:18Z",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
+          "minOSVersion": "16.0",
+          "localizedDescription": "## What's new in 4.4.0\r\n\r\n### New\r\n- Added auto-connect for LocalDevVPN, so idevice installs turn it on and wait for it instead of failing\r\n- Added a custom User-Agent in Settings › Sources, plus per-source overrides, based on the idea from @miuirussia in [#40](https://github.com/faroukbmiled/RyukSign/pull/40)\r\n- Added Merge Entitlements in Signing Options\r\n- Added Notifications settings to pick which toasts show, their style, position and duration, plus a toast History\r\n- Added RyukSign Source to the recommended sources\r\n- Added a split Settings layout on iPad and the unfolded iPhone Duo\r\n- Added Premium RyukSign Sources to Settings with your premium end date and a reminder before it ends\r\n\r\n### Improvements\r\n- Improved signing on wide screens with app details and options side by side\r\n- Improved toasts to follow your accent color and swipe away more smoothly\r\n- Improved Settings by grouping source and app update options in one place\r\n- Improved premium keys: buy, find and manage them on the new RyukSign website\r\n\r\n### Fixes\r\n\r\n- Fixed downloads remembering the wrong source when the same app is in several sources\r\n- Fixed adding a source by URL sometimes not saving\r\n- Fixed item counts reading \"1 items\"\r\n- Fixed the \"Learn more\" link and some settings descriptions getting cut off\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.3.0...v4.4.0\r\n\r\n<sub>Built 2026-12-10 from [`fcf25e3`](https://github.com/faroukbmiled/RyukSign/commit/fcf25e37b2166bcc5e0d0d64071c9ad83d5c0871)</sub>",
+          "sha256": "779d10a568f2bd7e523dc0ac3d10d192143595563dda9697f62aa734d5116a43"
+        },
+        {
           "version": "4.3.0",
           "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
           "date": "2026-12-02T03:07:32Z",
@@ -633,16 +653,6 @@
           "minOSVersion": "16.0",
           "localizedDescription": "## What's new in 4.0.0\r\n\r\n### New\r\n\r\n- Added iPhone Duo support with a full screen layout and landscape when unfolded\r\n- Added an Enable iPhone Duo Support signing experiment\r\n- Added update choices: tapping Update lists every source that has the app with its version and description, and you can pin a source to update from it automatically\r\n- Added Update, View in Sources and Reset Update Source to the Library app menu\r\n- Added an Update line under Library apps that have a newer version, can be turned off from the Library filter menu\r\n- Added an Updates filter to the Library\r\n- Added update options in Settings › Sources: always take the newest version, skip the choice when only one source has the app, group updates by app and check on launch\r\n- Added offline sources: repositories open instantly from a saved copy, with refresh and cache options in Settings › Sources\r\n- Added favorite repositories, pinned in their own section at the top of Sources\r\n- Added sorting for repositories by name, app count or date added\r\n- Added app counts to repositories, can be turned off in Settings › Sources\r\n- Added news from every source to All Repositories, can be turned off in Settings › Sources\r\n- Added an option to delete older versions of an app after installing an update, kept by default\r\n- Added an on-device certificate for local installs, so installing no longer depends on a downloaded certificate\r\n- Added Detect Failed Installs in Installation settings, so updates iOS refuses show an error instead of completing\r\n- Added Minimum OS and entitlements to app info\r\n- Added a confirmation before installing from a link\r\n- Added Block Sandbox Escape and Remove App Groups signing options to protect against the bad_query and worse_query exploits\r\n\r\n### Improvements\r\n\r\n- Improved update checks: one row per Library app, the same count everywhere and faster checks on large sources\r\n- Improved installs: the app is packed at full priority and without compression\r\n- Improved install queues: a",
           "sha256": "5a3626559481db350c79882959c76ee37ff5110ec6b8fae4202f93d8cf309d94"
-        },
-        {
-          "version": "3.0.1",
-          "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
-          "date": "2026-09-10T00:22:04Z",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v3.0.1/RyukSign.ipa",
-          "size": 18082648,
-          "minOSVersion": "16.0",
-          "localizedDescription": "🚀 **Automated Release**\r\n\r\n**Build Date:** 2026-09-10 01:17:55\r\n**Commit:** 844466cee6f212291913ba5216f8f19a9c016dea\r\n\r\n## 📦 Changes\r\n- Improved iPad layout for Add Source and Premium screens\r\n- Fixed dylib detection and tweak injection on more apps\r\n- Fixed app icon resolution on localized apps\r\n- Fixed duplicate dylib and Web Manager upload entries\r\n- Fixed file pickers and navigation reliability\r\n- Fixed Clear Cache After Installing not freeing space\r\n- Fixed Delete After Installing during batch installs\r\n- Fixed Automatic Cleanup not running after app closure\r\n\r\n## 📥 Download\r\nDownload the IPA file from the release assets below.\r\n\r\n---\r\n*This release was automatically generated*",
-          "sha256": "cd7d836215d6aa059d404f4b18ef78af9943d44c394a96b937231da601c615b8"
         }
       ],
       "appPermissions": {
@@ -652,10 +662,10 @@
           "NSUserNotificationUsageDescription": "RyukSign will notify you when downloads complete and are ready to import."
         }
       },
-      "version": "4.3.0",
-      "versionDate": "2026-12-02T03:07:32Z",
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
-      "size": 22479916
+      "version": "4.4.0",
+      "versionDate": "2026-12-10T08:58:18Z",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+      "size": 22580668
     }
   ],
   "news": []
