@@ -4,6 +4,7 @@ Usage: python3 gen_source.py sources.json source.json   (env GITHUB_TOKEN option
 import urllib.parse, json, os, re, sys, struct, zlib, hashlib, plistlib, urllib.request
 
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+ALT_GALLERY_URL = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json"
 
 def req(url, headers=None, api=False):
     h = {"User-Agent": "ipa-source-gen"}
@@ -56,6 +57,31 @@ def remote_info_plist(url, size):
             return plistlib.loads(data)
         p += 46 + nl + el + cl
     raise RuntimeError("Info.plist not found")
+
+def altgallery_bundle_ids():
+    """Bundle ids AltGallery already curates; this mirror feed must not duplicate them."""
+    try:
+        with req(ALT_GALLERY_URL) as r:
+            data = json.load(r)
+    except Exception as e:  # network trouble must not break feed generation
+        print(f"  ! AltGallery dedupe unavailable: {e}", file=sys.stderr)
+        return set()
+    apps = data.get("apps", []) if isinstance(data, dict) else data
+    return {(a.get("bundleIdentifier") or "").strip().lower() for a in apps if a.get("bundleIdentifier")}
+
+
+def drop_altgallery_duplicates(apps, bundle_ids):
+    if not bundle_ids:
+        return apps
+    kept = []
+    for app in apps:
+        bid = (app.get("bundleIdentifier") or "").strip().lower()
+        if bid and bid in bundle_ids:
+            print(f"  - {app.get('name') or bid}: already in AltGallery, skipped", file=sys.stderr)
+            continue
+        kept.append(app)
+    return kept
+
 
 def sha256_of(url):
     h = hashlib.sha256()
@@ -124,6 +150,7 @@ def main(cfg_path, out_path):
             L = merged[0]
             app.update(version=L["version"], versionDate=L["date"], downloadURL=L["downloadURL"], size=L["size"])
         apps.append(app)
+    apps = drop_altgallery_duplicates(apps, altgallery_bundle_ids())
     src = {k: v for k, v in cfg.items() if k not in ("apps", "maxVersions")}
     src["apps"] = apps; src.setdefault("news", [])
     with open(out_path, "w") as f: json.dump(src, f, ensure_ascii=False, indent=2); f.write("\n")

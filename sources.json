@@ -7,33 +7,6 @@
   "maxVersions": 5,
   "apps": [
     {
-      "repo": "NeoFreeBird/app",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "assetRegex": "^NeoFreeBird-sideloaded-X_.*\\.ipa$",
-      "includePrerelease": false,
-      "sha256": false,
-      "name": "X (NeoFreeBird)",
-      "developerName": "NeoFreeBird",
-      "subtitle": "Modified X with BHTwitter",
-      "localizedDescription": "NeoFreeBird, looking like the modern X app.",
-      "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/x_icon_rounded.png",
-      "tintColor": "#000000",
-      "category": "social"
-    },
-    {
-      "repo": "bggRGjQaUbCoE/PiliPlus",
-      "assetRegex": "^PiliPlus_ios_.*\\.ipa$",
-      "name": "PiliPlus",
-      "developerName": "bggRGjQaUbCoE",
-      "subtitle": "第三方哔哩哔哩客户端（Flutter）",
-      "localizedDescription": "第三方哔哩哔哩客户端（Flutter）",
-      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "#4A90E2",
-      "category": "entertainment",
-      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])",
-      "prerelease": false
-    },
-    {
       "repo": "bggRGjQaUbCoE/PiliPlus",
       "assetRegex": "^PiliPlus_ios_.*\\.ipa$",
       "name": "PiliPlus Beta",
@@ -47,19 +20,6 @@
       "prerelease": true,
       "bundleIdSuffix": ".beta",
       "versionFrom": "tag"
-    },
-    {
-      "repo": "open-ani/animeko",
-      "assetRegex": "^ani-[^/]*\\.ipa$",
-      "name": "Animeko",
-      "developerName": "open-ani",
-      "subtitle": "一站式弹幕追番平台：Bangumi 云收藏同步、离线缓存、BT、弹幕过滤",
-      "localizedDescription": "一站式弹幕追番平台：Bangumi 云收藏同步、离线缓存、BT、弹幕过滤",
-      "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
-      "tintColor": "#4A90E2",
-      "category": "entertainment",
-      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])",
-      "prerelease": false
     },
     {
       "repo": "open-ani/animeko",
@@ -106,20 +66,6 @@
     {
       "repo": "June6699/dart_simple_live",
       "assetRegex": "^ios_no_sign\\.ipa$",
-      "name": "Simple Live",
-      "developerName": "June6699",
-      "subtitle": "简简单单的看直播（SimpleLive 续）",
-      "localizedDescription": "简简单单的看直播（SimpleLive 续）",
-      "iconURL": "https://raw.githubusercontent.com/June6699/dart_simple_live/master/simple_live_app/assets/logo.png",
-      "tintColor": "#4A90E2",
-      "category": "entertainment",
-      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])",
-      "prerelease": false,
-      "tagExcludeRegex": "^tv"
-    },
-    {
-      "repo": "June6699/dart_simple_live",
-      "assetRegex": "^ios_no_sign\\.ipa$",
       "name": "Simple Live Beta",
       "developerName": "June6699",
       "subtitle": "Simple Live 预发布版",
@@ -132,19 +78,6 @@
       "tagExcludeRegex": "^tv",
       "bundleIdSuffix": ".beta",
       "versionFrom": "tag"
-    },
-    {
-      "repo": "Mak5er/AirCard-iOS",
-      "assetRegex": "^AirCard-iOS\\.ipa$",
-      "name": "AirCard",
-      "developerName": "Mak5er",
-      "subtitle": "Wallet 卡面与锁屏密码主题",
-      "localizedDescription": "Apple Wallet card skins and lock screen passcode themes.",
-      "iconURL": "https://raw.githubusercontent.com/Mak5er/AirCard-iOS/main/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon-60@3x.png",
-      "tintColor": "#4A90E2",
-      "category": "utilities",
-      "prerelease": false,
-      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
     },
     {
       "repo": "beckyeeky/lc-source",
@@ -188,20 +121,6 @@
       "localizedDescription": "面向 iOS 26+ 的本地隐私打码工具。自动识别人脸、号码、二维码等，支持 Apple Intelligence 语义补充；全程离线，原图不被修改。官方发布的是未签名自检包 IPA。仓库未放置许可证。",
       "iconURL": "https://raw.githubusercontent.com/zxfccmm4/QuickCover/main/QuickCover/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#4A90E2",
-      "category": "utilities",
-      "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
-    },
-    {
-      "repo": "faroukbmiled/RyukSign",
-      "bundleIdentifier": "ryuk2.anoxclan.com",
-      "assetRegex": "^[Rr]yukSign\\.ipa$",
-      "prerelease": false,
-      "name": "RyukSign",
-      "developerName": "faroukbmiled",
-      "subtitle": "在设备上用自己的证书签名并安装 IPA",
-      "localizedDescription": "Feather 的衍生应用（GPL-3.0）。用自己的 .p12 / .mobileprovision 在设备上签名并安装应用，另有插件管理、文件传输/WebDAV、下载管理和源更新检查。官方发布包为未签名 IPA。本条目只收录 GitHub Releases 中的 RyukSign.ipa。",
-      "iconURL": "https://raw.githubusercontent.com/faroukbmiled/RyukSign/main/repo-icon.png",
-      "tintColor": "#C96FAD",
       "category": "utilities",
       "betaRegex": "(?<![a-z])(beta|alpha|rc|nightly|pre|dev)(?![a-z])"
     }
