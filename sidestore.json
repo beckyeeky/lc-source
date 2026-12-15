@@ -49,6 +49,16 @@
       "category": "social",
       "versions": [
         {
+          "version": "459.0.0",
+          "buildVersion": "1137893281",
+          "date": "2026-12-15T13:04:33Z",
+          "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16861272619/Threads_459.0.0_Pulse_1.35.1_sideload.ipa",
+          "size": 140952946,
+          "minOSVersion": "16.3",
+          "localizedDescription": "Unmodified sideload artifact from https://github.com/mumuisdog/ThreadsPulse/actions/runs/49504221076\nArtifact: 16861272619\nSHA-256: c7acbfb510bae1b609d35f4899b288230ca3f940de2fb64546c9611cb6415291\nMinimum iOS: 16.3\nIncludes extensions. Not device-tested. No noplugins variant.",
+          "sha256": "c7acbfb510bae1b609d35f4899b288230ca3f940de2fb64546c9611cb6415291"
+        },
+        {
           "version": "458.0.0",
           "buildVersion": "1131985825",
           "date": "2026-12-10T13:12:33Z",
@@ -67,16 +77,6 @@
           "minOSVersion": "16.3",
           "localizedDescription": "Unmodified sideload artifact from https://github.com/mumuisdog/ThreadsPulse/actions/runs/46118652770\nArtifact: 15252712785\nSHA-256: 9c2f2e0cca217a02a6b9d1eef165f7eea7a45a9a8b07ef8b705f92f3578e8c61\nMinimum iOS: 16.3\nIncludes extensions. Not device-tested. No noplugins variant.",
           "sha256": "9c2f2e0cca217a02a6b9d1eef165f7eea7a45a9a8b07ef8b705f92f3578e8c61"
-        },
-        {
-          "version": "456.0.0",
-          "buildVersion": "1114829568",
-          "date": "2026-11-23T10:09:16Z",
-          "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-14706223446/Threads_456.0.0_Pulse_1.31.1_sideload.ipa",
-          "size": 118225555,
-          "minOSVersion": "16.3",
-          "localizedDescription": "Unmodified sideload artifact from https://github.com/mumuisdog/ThreadsPulse/actions/runs/44902209474\nArtifact: 14706223446\nSHA-256: fcbb4a162bfee826e61a0f12b422ecf3b6ec37e46dc9a1942c88488231908532\nMinimum iOS: 16.3\nIncludes extensions. Not device-tested. No noplugins variant.",
-          "sha256": "fcbb4a162bfee826e61a0f12b422ecf3b6ec37e46dc9a1942c88488231908532"
         }
       ],
       "appPermissions": {
@@ -107,10 +107,10 @@
           "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll."
         }
       },
-      "version": "458.0.0",
-      "versionDate": "2026-12-10T13:12:33Z",
-      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16343957306/Threads_458.0.0_Pulse_1.35.1_sideload.ipa",
-      "size": 135445174
+      "version": "459.0.0",
+      "versionDate": "2026-12-15T13:04:33Z",
+      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16861272619/Threads_459.0.0_Pulse_1.35.1_sideload.ipa",
+      "size": 140952946
     },
     {
       "bundleIdentifier": "com.kanayayuutou.CortEX",
