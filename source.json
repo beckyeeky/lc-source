@@ -16,6 +16,15 @@
       "bundleIdentifier": "org.animeko.animeko.beta",
       "versions": [
         {
+          "version": "6.5.0-beta01",
+          "buildVersion": "6.5.31",
+          "date": "2026-12-23T11:06:49Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0-beta01/ani-6.5.0-beta01.ipa",
+          "size": 48482842,
+          "minOSVersion": "16.0",
+          "localizedDescription": "- 新增评论详情页，可查看完整回复、接收回复通知并直接定位到对应回复，支持删除自己发布的评论和回复\r\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\r\n- 搜索支持输入关键词、番剧编号、番剧链接和剧集链接，并优化搜索建议与候选结果排序 (#3503 by @rinnein)\r\n- 评论编辑器支持选中文字后设置格式、批量上传图片和粘贴自动识别链接，图片以独立图片块显示，上传失败可重试\r\n- 优化弹幕加载，支持加载经过服务端过滤的弹幕，各来源加载完成即可显示，减少等待时间 (#3754 by @GeneralK1ng)\r\n- 缩短桌面端更新时的重启等待时间，安装准备在下载阶段完成\r\n- macOS 安装包仅支持 Apple 芯片设备，停止提供 Intel 版本\r\n\r\n----\r\n\r\n- 完善繁体中文（台湾）翻译 (#3670 by @monarchsofchaos004-gif)\r\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\r\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善关键词提取的准确性\r\n- 下载选源默认使用自动匹配，在本次会话内保留切换后的模式及列表滚动位置\r\n- 人物和角色详情支持复制名字与基本信息，简介可选中文字，仅通过「显示更多」展开\r\n- 改善非中文系统下中文、日文和韩文的字体显示 (#3749 by @NihilDigit)\r\n- 调整页面与个人信息卡片的背景色，使主题配色更一致 (#3733 by @NihilDigit)\r\n- 优化弹幕播放性能，减少内存开销 (#3708 by @myot233)\r\n- 降低半透明弹幕的绘制开销，提升播放流畅度 (#3709 by @myot233)\r\n- 优化电视端侧边导航栏动画，提升操作流畅度 (#3712 by @myot233)\r\n- 减少电视端首页不必要的背景处理，降低资源占用 (#3721 by @myot233)\r\n- 优化电视端首页背景效果的复用，减少重复绘制开销 (#3722 by @myot233)\r\n- 优化播放器性能，减少播放信息面板关闭时的资源占用，并降低桌面端读取播放信息时的界面卡顿\r\n- 修复设置偶尔显示为默认值或更新未及时生效的问题\r\n- 修复 iOS 打开视频增强菜单时可能崩溃的问题\r\n- 修复部分合集种子选错剧集文件的问题\r\n- 修复弹幕加载回退延迟和错集缓存问题，改善发送失败处理，手机端发送失败时保留编辑内容 (#3766 by @GeneralK1ng)\r\n- 修复弹幕在掉帧或恢复播放后忽快忽慢的问题\r\n- 修复顶部、底部和滚动弹幕的显示开关未正确生效的问题 (#3666 by @bighamx)\r\n- 修复 Bangumi 同步时分页数据重复导致的异常 (#3752 by @Verlintas)\r\n- 修复 macOS 应用异常退出后仍阻止显示器休眠的问题\r\n- 修复鼠标停留在播放器底栏或进度条上时控制器仍自动隐藏的问题\r\n- 修复详情页加载高清封面时短暂空白的问题，加载期间保留列表缩略图\r\n- 修复制作人员兼任多个职位时，导演等职位被遗漏的问题\r\n- 修复声优详情的参与作品遗漏配音作品的问题，并优先显示配音身份\r\n- 修复窄屏下收藏统计被按钮遮挡的问题，空间不足时自动缩写数字 (#3649 by @FatPanda8885)\r\n- fix(datasource-test-mcp): 用专属 dispatcher 运行无窗口 probe_video, 修复远程 HLS 的主线程校验误报 (#3628 by @wdw89)\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.5.0-beta01\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.0-beta01/ani-6.5.0-beta01-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.0-beta01/ani-6.5.0-bet"
+        },
+        {
           "version": "6.4.0-beta02",
           "buildVersion": "6.4.32",
           "date": "2026-10-22T07:55:11Z",
@@ -50,25 +59,16 @@
           "size": 46121933,
           "minOSVersion": "14.0",
           "localizedDescription": "- 数据源选择器提供自动匹配、手动查找和 BT 资源三种模式，支持直接浏览数据源剧集并记住选择，方便后续切集，同时优化 BT 资源搜索、筛选和列表展示\r\n- Android 和 iOS 支持系统画中画播放，并提供应用切到后台时的播放行为设置 (#3466 by @GeneralK1ng)\r\n- PikPak 支持与本地 BT 同时启用，优先使用云端资源并在不可用时回退到本地 BT，优化播放、缓存下载和续传体验，支持 Android 后台下载，并显示云盘剩余空间及空间不足提示 (#3444 by @NihilDigit)\r\n- 改进在线视频插播广告过滤并默认开启，优化起播和续播速度，修复桌面端播放进度跳动，并在 iOS 提供广告过滤开关 (#3471 by @NihilDigit)\r\n\r\n----\r\n\r\n- 播放器弹幕设置支持直接管理弹幕来源和校准弹幕时间 (#3480 by @Tsukumi233)\r\n- Windows 支持多点触控和触控笔输入，可在图片查看器中双指缩放，并改善触摸拖动的响应和流畅度 (#3461 by @NihilDigit)\r\n- 支持离线自动或手动标记剧集看过，联网后自动同步，同步状态页面按剧集合并展示播放进度与看过状态\r\n- 剧集列表按正片、特别篇等类型分组，上一集、下一集及自动连播仅在同类型剧集间切换\r\n- 改善全屏、画中画及宽窄布局切换时的播放连续性，减少切换导致的播放中断\r\n- 同步状态页面中的删除操作显示对应的番剧和剧集名称\r\n- 优化电视端无障碍朗读，避免朗读探索页滚动进度\r\n- 修复看完一集后播放历史消失的问题，保留观看记录，再次播放已看完的剧集时从头开始\r\n- 修复 Android 切换全屏、切到后台或锁屏后可能黑屏且无法恢复的问题，支持在原播放位置自动恢复\r\n- 修复分段放送番剧在弹弹 play 中合并收录时匹配到错误剧集的问题，优先按剧集标题精确匹配\r\n- 修复弹弹 play 匹配请求失败时导致弹幕获取异常的问题\r\n- 修复 Android 复制日志时的崩溃，并改善视频增强效果的稳定性\r\n- 修复电视端列表刷新移除当前聚焦卡片时的焦点恢复问题，使焦点落到相邻卡片\r\n- 修复sync时全部模块 androidDeviceTest 无法解析 kotlin-test (#3500 by @GeneralK1ng)\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.2.0...v6.3.0-alpha01\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-universal.apk\r\n\r\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.3.0-alpha01/ani-6.3.0-alpha01-arm64-v8a.apk\r\n\r\n[github-android-armeabi-v7"
-        },
-        {
-          "version": "6.2.0-beta01",
-          "buildVersion": "6.2.31",
-          "date": "2026-09-22T08:19:42Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.2.0-beta01/ani-6.2.0-beta01.ipa",
-          "size": 46220023,
-          "minOSVersion": "14.0",
-          "localizedDescription": "- 新增 Android TV 客户端，支持大屏首页、条目详情、播放、收藏、搜索、每日放送、设置与电视端扫码登录 (#3271)，感谢 @GrahamZen 在 #3217 中的前期探索\r\n- 缓存支持按线路批量选择多集，并按条目级查询资源，下载多集更顺畅\r\n- 自动跳过 OP/ED 前会提前缓存跳转后的内容\r\n- 条目详情新增系列关系图，可直观查看续集、番外和衍生并直接跳转\r\n- 剧集列表新增 TMDB 剧照、观看进度条与已看完角标，选集识别更直观\r\n- 在线播放进度条会显示已缓冲范围，缓冲时会显示当前下载速度\r\n- 播放页支持拖入本地视频文件直接播放，仅本次播放有效\r\n- 修复只标画质或语言的线路被当成集号不明而无法匹配的问题 (#3345 by @GrahamZen)\r\n\r\n----\r\n\r\n- 支持 GitHub 登录与账号绑定\r\n- 关于页新增构建信息，便于反馈问题时复制版本、分支、commit 与平台信息\r\n- 缓存详情页显示下载器状态、解析阶段与最近分片错误，便于诊断停滞任务\r\n- iOS 全屏播放期间锁定横屏，并优化横屏刘海侧边距\r\n- 修复重试下载更新包后进度在多个旧数值之间跳动的问题\r\n- 修复桌面端全屏播放时按 ESC 返回上一页而不是退出全屏的问题\r\n- 修复从播放页返回条目页后剧集看过状态没有及时更新的问题\r\n- 修复人物和角色侧边预览中的图片无法点击放大，以及移动端大图查看器覆盖范围不正确的问题\r\n- 图片加载恢复内存缓存，减少返回页面或滚动列表时的重复解码\r\n- 数据源搜索内容协商优化，提升部分站点的资源搜索兼容性\r\n- 播放缓冲策略在各平台统一，在线源回退播放时更不容易重新下载\r\n- 系列关系图中未在本地缓存的条目也能显示收藏状态\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.2.0-alpha01...v6.2.0-beta01\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-universal.apk\r\n\r\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-arm64-v8a.apk\r\n\r\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-armeabi-v7a.apk\r\n\r\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.2.0-beta01/ani-6.2.0-beta01-x86_64.apk\r\n\r\n[cf-win-x64]: https://d.myani.o"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "6.4.0-beta02",
-      "versionDate": "2026-10-22T07:55:11Z",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0-beta02/ani-6.4.0-beta02.ipa",
-      "size": 48605296
+      "version": "6.5.0-beta01",
+      "versionDate": "2026-12-23T11:06:49Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0-beta01/ani-6.5.0-beta01.ipa",
+      "size": 48482842
     },
     {
       "name": "Eros-FE",
