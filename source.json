@@ -6,6 +6,35 @@
   "website": "https://github.com/beckyeeky",
   "apps": [
     {
+      "name": "PiliPlus Beta",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "PiliPlus 预发布版",
+      "localizedDescription": "PiliPlus 预发布版",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#4A90E2",
+      "category": "entertainment",
+      "bundleIdentifier": "com.example.piliplus.beta",
+      "versions": [
+        {
+          "version": "2.2.2-pre",
+          "buildVersion": "5717",
+          "date": "2026-12-26T10:43:06Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "size": 25152372,
+          "minOSVersion": "15.0",
+          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.2-pre",
+      "versionDate": "2026-12-26T10:43:06Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+      "size": 25152372
+    },
+    {
       "name": "Animeko Beta",
       "developerName": "open-ani",
       "subtitle": "Animeko alpha/beta 预发布版",
