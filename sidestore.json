@@ -49,6 +49,16 @@
       "category": "social",
       "versions": [
         {
+          "version": "460.0.0",
+          "buildVersion": "1143321041",
+          "date": "2026-12-29T16:33:12Z",
+          "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-18103710515/Threads_460.0.0_Pulse_1.38.0_sideload.ipa",
+          "size": 142871556,
+          "minOSVersion": "16.3",
+          "localizedDescription": "Unmodified sideload artifact from https://github.com/927tx/ThreadsPulse/actions/runs/52422166776 (fork identical to mumuisdog/ThreadsPulse v1.38.0 / fc8e1232)\nArtifact: 18103710515\nSHA-256: b4dd5c312d22a036896dbb78a2fcb601acb90f49d041b8e8946991dd023c8f64\nMinimum iOS: 16.3\nIncludes extensions. Not device-tested. No noplugins variant.",
+          "sha256": "b4dd5c312d22a036896dbb78a2fcb601acb90f49d041b8e8946991dd023c8f64"
+        },
+        {
           "version": "459.0.0",
           "buildVersion": "1137893281",
           "date": "2026-12-15T13:04:33Z",
@@ -93,24 +103,24 @@
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSLocationAlwaysUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
+          "NSAppleMusicUsageDescription": "Threads uses Apple Music access to connect your account and add songs you discover to your music library.",
           "NSCameraUsageDescription": "Threads uses your camera to do things like help you take photos when posting.",
+          "NSContactsUsageDescription": "This helps you and others find your friends and more.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
+          "NSLocationAlwaysUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
+          "NSLocationUsageDescription": "Select ok to make some features work. You can change this anytime in Settings.",
+          "NSLocationWhenInUseUsageDescription": "Your location will be used to show places nearby, allowing you to tag a place on your post.",
+          "NSMicrophoneUsageDescription": "Threads uses your microphone to do things like help you record audio when posting.",
           "NSMotionUsageDescription": "This makes some features work. You can always change this later in Settings.",
           "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
-          "NSAppleMusicUsageDescription": "Threads uses Apple Music access to connect your account and add songs you discover to your music library.",
-          "NSSpeechRecognitionUsageDescription": "Threads uses speech recognition on your device to turn what you say in a voice recording into captions.",
-          "NSLocationUsageDescription": "Select ok to make some features work. You can change this anytime in Settings.",
-          "NSMicrophoneUsageDescription": "Threads uses your microphone to do things like help you record audio when posting.",
-          "NSLocationWhenInUseUsageDescription": "Your location will be used to show places nearby, allowing you to tag a place on your post.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Select \"Always Allow\" to make some features work. You can change this anytime in Settings.",
-          "NSContactsUsageDescription": "This helps you and others find your friends and more.",
-          "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll."
+          "NSPhotoLibraryUsageDescription": "This lets you share photos from your library and save photos to your Camera Roll.",
+          "NSSpeechRecognitionUsageDescription": "Threads uses speech recognition on your device to turn what you say in a voice recording into captions."
         }
       },
-      "version": "459.0.0",
-      "versionDate": "2026-12-15T13:04:33Z",
-      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-16861272619/Threads_459.0.0_Pulse_1.35.1_sideload.ipa",
-      "size": 140952946
+      "version": "460.0.0",
+      "versionDate": "2026-12-29T16:33:12Z",
+      "downloadURL": "https://github.com/beckyeeky/lc-source/releases/download/threadspulse-artifact-18103710515/Threads_460.0.0_Pulse_1.38.0_sideload.ipa",
+      "size": 142871556
     },
     {
       "bundleIdentifier": "com.kanayayuutou.CortEX",
